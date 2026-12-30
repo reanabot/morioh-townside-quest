@@ -156,3 +156,132 @@
     color: var(--color-foreground);
   }
 }
+
+/* ---------- Kazenami adventure: manga pop design system ---------- */
+:root {
+  --radius: 0.35rem;
+  --ink: oklch(0.18 0.05 300);
+  --paper: oklch(0.975 0.025 92);
+  --pop-pink: oklch(0.7 0.23 352);
+  --pop-purple: oklch(0.52 0.21 300);
+  --pop-teal: oklch(0.78 0.13 190);
+  --pop-yellow: oklch(0.9 0.17 96);
+  --pop-green: oklch(0.8 0.18 145);
+  --pop-red: oklch(0.58 0.24 22);
+  --night: oklch(0.2 0.07 280);
+  --background: var(--ink);
+  --foreground: var(--paper);
+  --card: var(--paper);
+  --card-foreground: var(--ink);
+  --primary: var(--pop-pink);
+  --primary-foreground: var(--ink);
+  --secondary: var(--pop-purple);
+  --secondary-foreground: var(--paper);
+  --accent: var(--pop-yellow);
+  --accent-foreground: var(--ink);
+  --muted: oklch(0.9 0.03 300);
+  --muted-foreground: oklch(0.42 0.06 300);
+  --border: var(--ink);
+  --ring: var(--pop-pink);
+}
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-paper: var(--paper);
+  --color-pop-pink: var(--pop-pink);
+  --color-pop-purple: var(--pop-purple);
+  --color-pop-teal: var(--pop-teal);
+  --color-pop-yellow: var(--pop-yellow);
+  --color-pop-green: var(--pop-green);
+  --color-pop-red: var(--pop-red);
+  --color-night: var(--night);
+  --font-display: "Bangers", "Impact", sans-serif;
+  --font-body: "Comic Neue", "Trebuchet MS", sans-serif;
+  --font-hand: "Caveat", cursive;
+}
+
+body {
+  font-family: var(--font-body);
+  overscroll-behavior: none;
+}
+
+@utility panel {
+  background: var(--paper);
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  box-shadow: 5px 5px 0 var(--ink);
+}
+@utility btn-pop {
+  font-family: var(--font-display);
+  letter-spacing: 0.06em;
+  border: 3px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+  color: var(--ink);
+  padding: 0.45rem 1rem;
+  cursor: pointer;
+  transition: transform 0.12s, box-shadow 0.12s;
+  &:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--ink); }
+  &:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+  &:disabled { opacity: 0.5; cursor: not-allowed; }
+}
+@utility halftone {
+  background-color: var(--pop-purple);
+  background-image:
+    radial-gradient(color-mix(in oklab, var(--pop-pink) 70%, transparent) 22%, transparent 23%),
+    linear-gradient(135deg, var(--pop-purple), var(--night));
+  background-size: 18px 18px, 100% 100%;
+}
+@utility speedlines {
+  background-image: repeating-conic-gradient(from 0deg, color-mix(in oklab, var(--paper) 22%, transparent) 0deg 2deg, transparent 2deg 9deg);
+}
+@utility placeholder-frame {
+  border: 3px dashed var(--ink);
+  background: repeating-linear-gradient(45deg, color-mix(in oklab, var(--pop-teal) 35%, var(--paper)) 0 10px, var(--paper) 10px 20px);
+  color: var(--ink);
+}
+
+@keyframes kz-shake { 0%,100%{transform:translate(0)} 15%{transform:translate(-12px,6px) rotate(-1deg)} 30%{transform:translate(10px,-8px) rotate(1deg)} 45%{transform:translate(-8px,-4px)} 60%{transform:translate(8px,6px)} 80%{transform:translate(-4px,2px)} }
+@keyframes kz-flash { 0%{opacity:0.95} 100%{opacity:0} }
+@keyframes kz-pop { 0%{transform:scale(0) rotate(-12deg);opacity:0} 60%{transform:scale(1.25) rotate(4deg);opacity:1} 100%{transform:scale(1) rotate(0)} }
+@keyframes kz-rise { from{transform:translateY(24px);opacity:0} to{transform:none;opacity:1} }
+@keyframes kz-slam { 0%{transform:scale(3);opacity:0} 55%{transform:scale(0.92);opacity:1} 100%{transform:scale(1)} }
+@keyframes kz-bars { from{transform:scaleY(0)} to{transform:scaleY(1)} }
+@keyframes kz-dash { to { stroke-dashoffset: -60; } }
+@keyframes kz-blink { 0%,100%{opacity:0.9} 45%{opacity:0.9} 50%{opacity:0.15} 55%{opacity:0.85} 60%{opacity:0.2} 66%{opacity:0.9} }
+@keyframes kz-wiggle { 0%,100%{transform:rotate(-8deg) translateY(0)} 50%{transform:rotate(8deg) translateY(-2px)} }
+@keyframes kz-pulse { 0%{transform:scale(0.85);opacity:0.9} 100%{transform:scale(1.5);opacity:0} }
+@keyframes kz-drift { from{transform:translateX(-300px)} to{transform:translateX(1300px)} }
+@keyframes kz-shimmer { 0%,100%{opacity:0.15;transform:translateX(0)} 50%{opacity:0.75;transform:translateX(8px)} }
+@keyframes kz-whip { 0%{stroke-dashoffset:3000;opacity:1} 55%{stroke-dashoffset:0;opacity:1} 100%{stroke-dashoffset:-3000;opacity:0.9} }
+@keyframes kz-collect { 0%{transform:scale(1);opacity:1} 100%{transform:scale(6);opacity:0} }
+@keyframes kz-firework { 0%{transform:scale(0.1);opacity:0} 20%{opacity:1} 100%{transform:scale(1.2);opacity:0} }
+@keyframes kz-step { 0%,100%{transform:translateX(-1.6px)} 50%{transform:translateX(1.6px)} }
+
+.kz-shake { animation: kz-shake 0.55s both; }
+.kz-flash { animation: kz-flash 0.6s both; }
+.kz-pop { animation: kz-pop 0.45s cubic-bezier(.2,1.4,.4,1) both; }
+.kz-rise { animation: kz-rise 0.45s both; }
+.kz-slam { animation: kz-slam 0.5s cubic-bezier(.2,1.2,.3,1) both; }
+
+/* map layers */
+.kz-hotspot { cursor: pointer; }
+.kz-hotspot .ring { stroke-dasharray: 10 8; animation: kz-dash 1.6s linear infinite; transition: stroke-width 0.2s, fill-opacity 0.2s; }
+.kz-hotspot .pulse { transform-box: fill-box; transform-origin: center; animation: kz-pulse 2s ease-out infinite; }
+.kz-hotspot:hover .ring, .kz-hotspot:focus-visible .ring { stroke-width: 6; fill-opacity: 0.35; }
+.kz-hotspot .label { transition: transform 0.2s; transform-box: fill-box; transform-origin: 50% 100%; }
+.kz-hotspot:hover .label, .kz-hotspot:focus-visible .label { transform: scale(1.3) translateY(-4px); }
+.kz-hotspot:focus { outline: none; }
+.kz-lamp { animation: kz-blink 5s infinite; }
+.kz-sprite { cursor: pointer; }
+.kz-sprite .body { transform-box: fill-box; transform-origin: 50% 100%; animation: kz-wiggle 1.2s ease-in-out infinite; }
+.kz-sprite:hover .body { animation-duration: 0.3s; }
+.kz-sprite.gone .body { animation: kz-collect 0.6s ease-out both; transform-origin: center; }
+.kz-cloud { animation: kz-drift 70s linear infinite; }
+.kz-wave { animation: kz-shimmer 3.5s ease-in-out infinite; }
+.kz-feet { animation: kz-step 0.5s ease-in-out infinite; }
+.kz-egg { cursor: pointer; fill: transparent; }
+.kz-whip path { stroke-dasharray: 3000; animation: kz-whip 0.9s cubic-bezier(.3,0,.2,1) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .kz-cloud, .kz-wave, .kz-lamp, .kz-feet { animation: none; }
+}

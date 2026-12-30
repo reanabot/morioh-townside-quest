@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Game structure
+- All personal/editable content (names, questions, messages, photo and artwork slots) lives in `src/game/content.ts`; components never hard-code it. Why: the owner edits one file.
+- Map geometry (hotspots, collectibles, walkers) lives in `src/game/world.ts` in 0–1000 map units; every map layer shares the MapView transform. Why: hotspots stay aligned and the map image is swappable.
+- Progression rules are pure functions in `src/game/progress.ts` (tested in `src/test/progress.test.ts`); each mini-game is its own component under `src/components/game/scenes/`.
+- The game is an original setting and cast; character art is a labelled placeholder slot until the owner supplies artwork.

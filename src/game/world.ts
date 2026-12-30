@@ -1,0 +1,45 @@
+/** Map geometry in map units (0–1000 across the town picture). Adjust if you swap the map image. */
+export type LocationId = "mender" | "school" | "studio" | "store" | "park" | "alley" | "coast" | "square";
+
+export type Location = { id: LocationId; name: string; district: string; x: number; y: number; r: number; episode: string; title: string; icon: string };
+
+export const LOCATIONS: Location[] = [
+  { id: "mender", name: "Ren's House", district: "Residential District", x: 690, y: 212, r: 52, episode: "Episode 2", title: "Second Chance Mends Everything", icon: "🔧" },
+  { id: "school", name: "Kazenami High", district: "School District", x: 165, y: 100, r: 82, episode: "Episode 3", title: "The Boyfriend Examination", icon: "🎀" },
+  { id: "studio", name: "Sumida Studio", district: "Hillside Neighbourhood", x: 540, y: 110, r: 62, episode: "Episode 4", title: "The Boyfriend Manuscript", icon: "🖋️" },
+  { id: "store", name: "Tsuru-ya Department Store", district: "Commercial District", x: 190, y: 490, r: 88, episode: "Side Story", title: "The Shopping List", icon: "🛍️" },
+  { id: "park", name: "Riverside Park", district: "Riverside", x: 580, y: 690, r: 68, episode: "Side Story", title: "Strangers by the River", icon: "🌸" },
+  { id: "alley", name: "Lantern Alley", district: "Old Town", x: 255, y: 735, r: 44, episode: "Side Story", title: "Don't Look Behind You", icon: "🏮" },
+  { id: "coast", name: "Lighthouse Point", district: "Coastal Neighbourhood", x: 935, y: 855, r: 50, episode: "Side Story", title: "A Message in a Bottle", icon: "🌊" },
+  { id: "square", name: "Clock Tower Square", district: "Central Town Square", x: 500, y: 478, r: 74, episode: "Final Episode", title: "The New Year's Chapter", icon: "🎆" },
+];
+
+export const SPRITE_SPOTS: [number, number][] = [
+  [335, 150], [470, 222], [830, 92], [905, 300], [780, 560], [395, 562],
+  [60, 445], [110, 602], [445, 702], [300, 858], [545, 925], [862, 722],
+];
+
+export const EGGS: { id: "pool" | "vending" | "boat" | "bridge"; x: number; y: number; r: number }[] = [
+  { id: "pool", x: 70, y: 262, r: 36 },
+  { id: "vending", x: 452, y: 822, r: 16 },
+  { id: "boat", x: 466, y: 938, r: 20 },
+  { id: "bridge", x: 818, y: 502, r: 28 },
+];
+
+export const WALKERS: { path: string; dur: number; hair: string; coat: string }[] = [
+  { path: "M618,500 A118,118 0 1 1 382,500 A118,118 0 1 1 618,500", dur: 46, hair: "fill-ink", coat: "fill-pop-pink" },
+  { path: "M30,885 L200,842 L400,816 L620,808 L400,816 L200,842 Z", dur: 70, hair: "fill-pop-yellow", coat: "fill-pop-teal" },
+  { path: "M330,30 Q402,160 372,280 Q300,342 80,356 Q300,342 372,280 Q402,160 330,30", dur: 80, hair: "fill-pop-purple", coat: "fill-pop-yellow" },
+  { path: "M960,92 L790,262 L662,386 L790,262 Z", dur: 52, hair: "fill-pop-red", coat: "fill-paper" },
+  { path: "M625,690 A45,62 0 1 1 535,690 A45,62 0 1 1 625,690", dur: 38, hair: "fill-ink", coat: "fill-pop-green" },
+];
+
+export const LAMPS: [number, number][] = [
+  [338, 20], [372, 78], [390, 148], [362, 232], [213, 348], [55, 372], [286, 268],
+  [388, 532], [612, 532], [618, 468], [385, 605], [476, 600], [650, 640], [818, 715],
+  [234, 690], [272, 690], [240, 742], [270, 760], [246, 782],
+];
+
+export const WAVES: [number, number][] = [
+  [120, 940], [260, 962], [640, 930], [760, 960], [900, 950], [830, 430], [860, 380], [815, 600], [700, 760], [680, 800],
+];
