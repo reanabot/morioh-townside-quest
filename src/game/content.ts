@@ -166,7 +166,7 @@ export const content = {
   },
 
   coast: {
-    intro: "A message bottle has washed up on the Morioh coast. Josuke thinks it might be another clue. Pull back the waves and investigate.",
+    intro: "A message bottle has drifted into Morioh Port. Josuke thinks it might be another clue. Search the harbour water and investigate.",
     bottleNote: "If you're reading this: yes, I was thinking about you. I usually am.",
   },
 
