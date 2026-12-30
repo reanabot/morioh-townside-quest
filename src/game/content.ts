@@ -23,6 +23,7 @@ export const content = {
     examiner: { name: "Yukako Yamagishi", role: "Stand User · Love Deluxe · Chief Interrogator", art: "" },
     artist: { name: "Rohan Kishibe", role: "Manga Artist · Stand User · Heaven’s Door", art: "" },
     ghost: { name: "Koichi Hirose", role: "Josuke’s friend · the voice of reason", art: "" },
+    reimi: { name: "Reimi Sugimoto", role: "Ghost · Guardian of Ghost Girl’s Alley", art: "" },
     keeper: { name: "Shigekiyo Yangu (Shigechi)", role: "Stand User · Harvest", art: "" },
     stranger: { name: "Okuyasu Nijimura", role: "Stand User · The Hand", art: "" },
   },
@@ -105,10 +106,10 @@ export const content = {
   },
 
   alley: {
-    intro: "Koichi says this alley has been acting strange. There are tiny Harvest units everywhere. Follow the clues — and whatever you do, don’t look behind you.",
-    hiddenMessage: "I looked for you in every street of this town before I even knew your name.",
+    intro: "Reimi Sugimoto is waiting in Ghost Girl’s Alley. This hidden passage lies between the world of the living and the afterlife. Follow the clues — but when you reach the exit, whatever you do, don’t look back. The spirits will pull you into the afterlife.",
+    hiddenMessage: "I love you to the moon and back, more than you know.",
     secretPhoto: { photo: "", caption: "The photo nobody else gets to see. (Add your secret photo.)" },
-    surprise: "BOO! …Sorry. I just wanted to say: she talks about you constantly. Even to ghosts.",
+    surprise: "You looked back…! Just kidding. Reimi has one last message for you: she knows how much you mean to her. Even the spirits can tell.",
   },
 
   park: {
