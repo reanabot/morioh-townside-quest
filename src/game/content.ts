@@ -64,11 +64,49 @@ export const content = {
 
   manuscript: {
     pages: [
-      { title: "Subject Identification", narration: "A fascinating specimen walked into my studio today. I simply HAD to draw him.", panels: [{ label: "Name", reveal: "Yoyo — answers to it about 70% of the time." }, { label: "Species", reveal: "Boyfriend. Rare. Well cared for." }, { label: "First impression", reveal: "Looks calm. Is not calm." }] },
-      { title: "Strengths", narration: "Reality gives a story its power — and his strengths are annoyingly real.", panels: [{ label: "Strength #1", reveal: "Makes her laugh when she's determined not to." }, { label: "Strength #2", reveal: "Remembers the small things." }, { label: "Strength #3", reveal: "Gives the best hugs. Verified." }] },
-      { title: "Weaknesses", narration: "No character is interesting without flaws. Fortunately, he has some.", panels: [{ label: "Weakness #1", reveal: "'I'm five minutes away' (he has not left)." }, { label: "Weakness #2", reveal: "Cannot choose a restaurant." }, { label: "Weakness #3", reveal: "Her. Obviously." }] },
-      { title: "Classified Information", narration: "I should not publish this page. I will anyway.", panels: [{ label: "TOP SECRET", reveal: "He rehearses what to say before calling." }, { label: "REDACTED", reveal: "He kept the first thing she ever gave him." }, { label: "EYES ONLY", reveal: "(Add an inside joke only you two understand.)" }] },
-      { title: "Final Verdict", narration: "I have drawn heroes, villains and monsters. This one… I approve of.", panels: [{ label: "THE VERDICT", reveal: "Subject is officially the main character of her story. Manuscript accepted." }] },
+      {
+        title: "THE SUBJECT: YOYO",
+        narration: "Heaven’s Door. Open. Hm… an unusual subject. A walking collection of anime opinions, guitar riffs, gym sessions and one truly concerning relationship with chopsticks.",
+        panels: [
+          { label: "IDENTITY", reveal: "Yoyo. Also known as the person who somehow became the main character of Reana’s favourite story." },
+          { label: "ANIME DOSSIER", reveal: "Bleach, Vinland Saga and JoJo’s Bizarre Adventure. A man of taste. I’ll allow it." },
+          { label: "SIDE QUESTS", reveal: "Bridger Western, OMDS, guitar, the gym… and apparently mastering chopsticks remains an unfinished arc." },
+        ],
+      },
+      {
+        title: "THE MANY ARCS",
+        narration: "A protagonist is defined by his character development. This one has several surprisingly compelling storylines.",
+        panels: [
+          { label: "THE MUSIC ARC", reveal: "Plays guitar and listens to his dad’s music. There is clearly a soundtrack to this man’s life." },
+          { label: "THE TRAINING ARC", reveal: "Puts in the work at the gym. Persistent, disciplined, and not one to give up easily." },
+          { label: "THE MAIN CHARACTER ENERGY", reveal: "Mature, funny and thoughtful. Somehow manages to be both a menace and a genuinely lovely person." },
+        ],
+      },
+      {
+        title: "EVIDENCE OF A SOFT SIDE",
+        narration: "The most interesting details are rarely the dramatic ones. Observe the evidence.",
+        panels: [
+          { label: "DIN TAI FUNG", reveal: "The first date. A landmark event in the history of Morioh — and the beginning of a rather important storyline." },
+          { label: "THE REAL GREEN FLAG", reveal: "Patient, respectful, protective and reassuring. He listens, communicates and makes her feel understood." },
+          { label: "THE LITTLE THINGS", reveal: "The jokes, the calls, the check-ins, the way he makes ordinary moments feel special. Those are the details worth remembering." },
+        ],
+      },
+      {
+        title: "CLASSIFIED: THE YOYO FILES",
+        narration: "I have uncovered several highly sensitive records. Publishing them is ethically questionable. Naturally, I’m doing it.",
+        panels: [
+          { label: "LOCATION PIN", reveal: "His place. Shreyas’s house. Places that became part of their story because they were there together." },
+          { label: "ONGOING INVESTIGATION", reveal: "The chopsticks incident remains unresolved. I recommend further observation." },
+          { label: "RELATIONSHIP RECORD", reveal: "Official since 9 November. Reana appears to be extremely fond of the subject. Frankly, the evidence is overwhelming." },
+        ],
+      },
+      {
+        title: "ROHAN’S FINAL VERDICT",
+        narration: "I’ve documented his interests, habits, strengths and peculiarities. But the most important part of this story isn’t something I can capture in a sketch.",
+        panels: [
+          { label: "HEAVEN’S DOOR: FINAL ENTRY", reveal: "He makes her feel safe, heard and loved. He keeps growing, shows up with patience, and makes her laugh. Verdict: an excellent protagonist. Do not let this one get away." },
+        ],
+      },
     ],
   },
 
