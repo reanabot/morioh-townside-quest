@@ -16,6 +16,15 @@ export function SceneryLayer() {
 export function LandmarkMotionLayer() {
   return (
     <svg viewBox={VB} className={layer} aria-hidden="true">
+      {/* Josuke's Part 4 family home: detached suburban house and garage. */}
+      <g transform="translate(690 212)" className="p4-residence">
+        <path d="M-38 -3 L0 -30 L38 -3 V27 H-38 Z" fill="#fffdf5" stroke="#211b2b" strokeWidth="3" strokeLinejoin="round" />
+        <path d="M-43 -3 L0 -35 L43 -3" fill="none" stroke="#d94b79" strokeWidth="5" strokeLinejoin="round" />
+        <rect x="-8" y="5" width="16" height="22" fill="#78bfc0" stroke="#211b2b" strokeWidth="2.5" />
+        <rect x="-31" y="3" width="13" height="12" fill="#f2d88b" stroke="#211b2b" strokeWidth="2" />
+        <rect x="18" y="3" width="13" height="12" fill="#f2d88b" stroke="#211b2b" strokeWidth="2" />
+        <path d="M-46 28 H46" stroke="#211b2b" strokeWidth="3" />
+      </g>
       {/* Budogaoka High: school gate and fluttering pennant */}
       <g transform="translate(165 100)" className="p4-school">
         <path d="M-39 18 V-13 H39 V18 M-46 18 H46 M-30 -13 V-25 H30 V-13" fill="none" stroke="#211b2b" strokeWidth="4" strokeLinejoin="round" />
@@ -52,6 +61,13 @@ export function LandmarkMotionLayer() {
       <g transform="translate(935 855)" className="p4-port">
         {[0,1,2].map((i) => <path key={i} d={`M-36 ${-12+i*13} q9 -6 18 0 t18 0 t18 0`} fill="none" stroke="#fffdf5" strokeWidth="3" strokeLinecap="round" style={{ animationDelay: `${i*.45}s` }} />)}
         <path d="M-8 -35 V-15 L22 -15 L-8 -35 M-8 -35 L-8 14" fill="none" stroke="#211b2b" strokeWidth="2.5" />
+      </g>
+      {/* Morioh Station: the station clock ticks above the entrance. */}
+      <g transform="translate(500 478)" className="p4-station">
+        <path d="M-36 16 V-12 H36 V16 M-43 16 H43 M-29 -12 L0 -28 L29 -12" fill="#fffdf5" stroke="#211b2b" strokeWidth="3" strokeLinejoin="round" />
+        <circle cx="0" cy="-15" r="7" fill="#f2d88b" stroke="#211b2b" strokeWidth="2" />
+        <path d="M0 -19 V-15 L3 -13" stroke="#211b2b" strokeWidth="1.5" strokeLinecap="round" />
+        <path d="M-9 16 V1 H9 V16" fill="#78bfc0" stroke="#211b2b" strokeWidth="2" />
       </g>
       {/* Super Fly: the transmission tower's warning beacon flashes */}
       <g transform="translate(830 340)" className="p4-tower">
