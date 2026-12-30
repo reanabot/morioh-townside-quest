@@ -4,7 +4,7 @@ export type LocationId = "mender" | "school" | "studio" | "store" | "park" | "al
 export type Location = { id: LocationId; name: string; district: string; x: number; y: number; r: number; episode: string; title: string; icon: string };
 
 export const LOCATIONS: Location[] = [
-  { id: "mender", name: "Higashikata Residence", district: "Morioh Suburbs", x: 690, y: 212, r: 52, episode: "DIAMOND IS UNBREAKABLE · HIGASHIKATA RESIDENCE", title: "Crazy Diamond Repairs the Clues", icon: "💎" },
+  { id: "mender", name: "Higashikata Residence", district: "Jozenji", x: 690, y: 212, r: 52, episode: "DIAMOND IS UNBREAKABLE · HIGASHIKATA RESIDENCE", title: "Crazy Diamond Repairs the Clues", icon: "💎" },
   { id: "school", name: "Budogaoka High School", district: "Budogaoka", x: 165, y: 100, r: 82, episode: "DIAMOND IS UNBREAKABLE · BUDOGAOKA HIGH", title: "Yukako’s Test of Love", icon: "💗" },
   { id: "studio", name: "Rohan’s House", district: "Kotodai · Block 2", x: 540, y: 110, r: 62, episode: "DIAMOND IS UNBREAKABLE · ROHAN KISHIBE", title: "Heaven’s Door: The Yoyo Files", icon: "📖" },
   { id: "store", name: "Kameyu Market", district: "Morioh · Shopping District", x: 190, y: 490, r: 88, episode: "DIAMOND IS UNBREAKABLE · KAMEYU MARKET", title: "A Very Bizarre Shopping Trip", icon: "🛍️" },
