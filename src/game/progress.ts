@@ -25,20 +25,20 @@ export const ALLEY_SPRITES_NEEDED = 4;
 
 /** A location is locked until the story reaches it. */
 export function lockReason(id: LocationId, s: Save): string | null {
-  if (id === "school" && !s.done.includes("mender")) return "Locked — restore the broken memories at Ren's House first.";
-  if (id === "studio" && !s.done.includes("school")) return "Locked — survive the examination at Kazenami High first.";
+  if (id === "school" && !s.done.includes("mender")) return "Locked — help Josuke restore the broken clues at his house first.";
+  if (id === "studio" && !s.done.includes("school")) return "Locked — survive Yukako’s examination at Budogaoka High first.";
   if (id === "alley" && s.sprites.length < ALLEY_SPRITES_NEEDED) return `Locked — the alley only appears to those who have found ${ALLEY_SPRITES_NEEDED} Korobi.`;
-  if (id === "square" && !MAIN_ACTIVITIES.every((a) => s.done.includes(a))) return "Locked — finish Ren's House, Kazenami High and Sumida Studio to begin the final chapter.";
+  if (id === "square" && !MAIN_ACTIVITIES.every((a) => s.done.includes(a))) return "Locked — finish Josuke’s, Yukako’s and Rohan’s investigations to unlock the final chapter.";
   return null;
 }
 export const isUnlocked = (id: LocationId, s: Save) => lockReason(id, s) === null;
 
 export const ACHIEVEMENTS = [
-  { id: "restorer", name: "Master Mender", desc: "Restore every broken memory.", icon: "🔧" },
-  { id: "survivor", name: "Ribbon Survivor", desc: "Finish the boyfriend examination.", icon: "🎀" },
-  { id: "subject", name: "The Artist's Favourite Subject", desc: "Read the manuscript to its final verdict.", icon: "🖋️" },
-  { id: "collector", name: "Korobi Collector", desc: "Find every Korobi in town.", icon: "🌱" },
-  { id: "explorer", name: "Kazenami Explorer", desc: "Visit every location on the map.", icon: "🗺️" },
+  { id: "restorer", name: "Crazy Diamond’s Repair", desc: "Restore every broken memory with Josuke.", icon: "💎" },
+  { id: "survivor", name: "Yukako’s Approval", desc: "Finish the boyfriend examination.", icon: "💗" },
+  { id: "subject", name: "Heaven’s Door: Open Book", desc: "Read Rohan’s investigation to its final verdict.", icon: "📖" },
+  { id: "collector", name: "Harvest Collector", desc: "Find every Harvest clue around Morioh.", icon: "🐞" },
+  { id: "explorer", name: "Morioh Local", desc: "Visit every location on the Morioh map.", icon: "🗺️" },
 ] as const;
 
 export function earnedAchievements(s: Save, totals: { sprites: number; locations: number }): string[] {

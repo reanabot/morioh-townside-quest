@@ -10,52 +10,52 @@
  * ============================================================
  */
 export const content = {
-  gameTitle: "Project Kazenami",
-  subtitle: "The Boyfriend Incident",
-  town: "Kazenami",
+  gameTitle: "PROJECT MORIOH",
+  subtitle: "A DIAMOND IS UNBREAKABLE SIDE STORY",
+  town: "Morioh",
   player: "Yoyo",
   author: "Reana",
   mapImage: "",
 
   cast: {
     player: { name: "Yoyo", role: "The Protagonist", art: "" },
-    mender: { name: "Ren", role: "The Mender · guardian spirit “Second Chance”", art: "" },
-    examiner: { name: "Class President Mio", role: "The Examiner · wielder of the Crimson Ribbons", art: "" },
-    artist: { name: "Kaoru Sumida", role: "The Manga Artist · reads people like pages", art: "" },
-    ghost: { name: "Hotaru", role: "The Girl of Lantern Alley", art: "" },
-    keeper: { name: "Pon", role: "Keeper of the Korobi", art: "" },
-    stranger: { name: "The Tidy Stranger", role: "Just wants a quiet lunch", art: "" },
+    mender: { name: "Josuke Higashikata", role: "Stand User · Crazy Diamond", art: "" },
+    examiner: { name: "Yukako Yamagishi", role: "Stand User · Love Deluxe · Chief Interrogator", art: "" },
+    artist: { name: "Rohan Kishibe", role: "Manga Artist · Stand User · Heaven’s Door", art: "" },
+    ghost: { name: "Koichi Hirose", role: "Josuke’s friend · the voice of reason", art: "" },
+    keeper: { name: "Shigekiyo Yangu (Shigechi)", role: "Stand User · Harvest", art: "" },
+    stranger: { name: "Okuyasu Nijimura", role: "Stand User · The Hand", art: "" },
   },
 
   intro: {
-    episode: "Episode 1",
-    title: "The Boyfriend Incident",
-    text: "A strange power has scattered a year of memories across the seaside town of Kazenami. Only one person can put them back together. Unfortunately for everyone, that person is Yoyo.",
+    episode: "MORIOH, 1999 — AN UNUSUAL CASE",
+    title: "THE BOYFRIEND INVESTIGATION",
+    text: "A strange Stand phenomenon has scattered fragments of a relationship across Morioh. Josuke recruits Yoyo to help investigate. Yukako has one question: does he actually know Reana, or is he all talk? Rohan is already reaching for Heaven’s Door.",
   },
 
   restore: {
-    intro: "Yo! Somebody smashed a whole pile of memories in my living room. My guardian spirit can mend anything — but only if YOU put the pieces where they belong. Pick one!",
+    intro: "OI, YOYO! Crazy Diamond can fix almost anything — but it can’t put a memory back together unless you find the pieces first. Help me restore these clues. And try not to break anything else, alright?",
     puzzles: [
-      { id: "frame", object: "Cracked photo frame", emoji: "🖼️", title: "The First Date", photo: "", message: "The day we first went out. You were nervous. I pretended I wasn't. (Replace me with the real story.)" },
-      { id: "ticket", object: "Torn ticket stub", emoji: "🎟️", title: "That One Trip", photo: "", message: "We got lost, it rained, and it was still perfect. (Replace me with the real story.)" },
-      { id: "mug", object: "Shattered mug", emoji: "☕", title: "An Ordinary Tuesday", photo: "", message: "Nothing special happened this day. That's exactly why I love it. (Replace me with the real story.)" },
+      { id: "frame", object: "Cracked photo frame", emoji: "🖼️", title: "The First Date: Din Tai Fung", photo: "", message: "The first date clue leads back to Din Tai Fung. A small detail that became part of the story." },
+      { id: "ticket", object: "Torn ticket stub", emoji: "🎟️", title: "A Morioh Detour", photo: "", message: "A recovered clue from the investigation. Add the real memory or photo here when you are ready." },
+      { id: "mug", object: "Shattered mug", emoji: "☕", title: "The Little Things", photo: "", message: "Not every important memory is a big event. Add one of your ordinary favourite moments here." },
     ],
-    finalMemory: { title: "The Special Memory", photo: "", message: "Some things never needed fixing. This is my favourite one of us. (Add your favourite photo and why.)" },
+    finalMemory: { title: "The Memory That Stayed", photo: "", message: "Some memories are stronger than any Stand. Add your favourite photo and the story behind it here." },
   },
 
   exam: {
-    intro: "Sit. Down. I will now determine whether you are worthy of being her boyfriend. Answer wrongly… and my ribbons will answer for me.",
+    intro: "SO YOU CLAIM TO KNOW EVERYTHING ABOUT HER? THEN PROVE IT. I will ask the questions. You will answer. And if you lie to me, you will regret it.",
     questions: [
-      { q: "Where was our first date?", options: ["A café", "The cinema", "A park", "He forgot"], answer: 0, right: "Hmph. Correct. You may keep breathing.", wrong: "WRONG! How do you forget THAT?!" },
-      { q: "What is her favourite food?", options: ["Sushi", "Pasta", "Pani puri", "Whatever is on your plate"], answer: 3, right: "…Accurate. Disturbingly accurate.", wrong: "INCORRECT! Watch her at dinner next time!" },
-      { q: "What does she say when she's 'fine'?", options: ["She is fine", "She is not fine", "Bring snacks immediately", "Both B and C"], answer: 3, right: "A survivor's answer. Well done.", wrong: "You fool! It's ALWAYS snacks!" },
-      { q: "Which memory does she bring up the most?", options: ["The time you got lost", "The first 'I love you'", "The cooking disaster", "Your terrible dancing"], answer: 1, right: "Correct. Even I felt something. Briefly.", wrong: "The ribbons are disappointed in you." },
-      { q: "What is your most boyfriend-ish habit?", options: ["Replying 'k'", "Stealing the blanket", "Sending memes at 2am", "Saying 'five more minutes'"], answer: 2, right: "Correct. She secretly loves them.", wrong: "Wrong! Know thyself, boyfriend!" },
+      { q: "Where did your first date take place?", options: ["Din Tai Fung", "The cinema", "A park", "A café"], answer: 0, right: "Hmph. Correct. At least you remember the beginning.", wrong: "WRONG! YOU FORGOT THE FIRST DATE?!" },
+      { q: "Which series is the entire town of Morioh from?", options: ["JoJo’s Bizarre Adventure", "One Piece", "Naruto", "Bleach"], answer: 0, right: "Obviously. You are standing inside the evidence.", wrong: "YOU’RE IN MORIOH. HOW DID YOU GET THAT WRONG?!" },
+      { q: "Which Stand belongs to Rohan Kishibe?", options: ["Heaven’s Door", "Crazy Diamond", "The Hand", "Harvest"], answer: 0, right: "Correct. Rohan is already writing that down.", wrong: "Rohan is judging you from across the street." },
+      { q: "What kind of games is Yoyo known to be interested in?", options: ["Western Roblox games", "Only chess", "Farming simulators exclusively", "He refuses to play games"], answer: 0, right: "Correct. A surprisingly specific interest.", wrong: "Wrong. You need to pay attention to the subject." },
+      { q: "What is Josuke’s Stand called?", options: ["Crazy Diamond", "Star Platinum", "Heaven’s Door", "Echoes"], answer: 0, right: "Correct! Now let’s see if you can keep that streak.", wrong: "Josuke is NOT fixing that answer for you." },
     ],
     ratings: [
-      { min: 5, title: "S-RANK: CERTIFIED BOYFRIEND", text: "Flawless. The ribbons salute you." },
-      { min: 3, title: "B-RANK: ACCEPTABLE BOYFRIEND", text: "You live. Barely. Study harder." },
-      { min: 0, title: "D-RANK: BOYFRIEND ON PROBATION", text: "She loves you anyway. I do not understand it." },
+      { min: 5, title: "S-RANK: MORIOH’S MOST TRUSTWORTHY", text: "Yukako lowers her guard. For now. Yoyo has passed the investigation." },
+      { min: 3, title: "B-RANK: UNDER OBSERVATION", text: "Yukako is not entirely convinced. You may continue your investigation." },
+      { min: 0, title: "D-RANK: SUSPICIOUS", text: "Yukako has many follow-up questions. This investigation is far from over." },
     ],
   },
 
@@ -84,7 +84,7 @@ export const content = {
     { type: "Favourite memory", text: "(Add another favourite memory here.)", photo: "" },
     { type: "Compliment", text: "You're the best thing I found this year.", photo: "" },
   ],
-  spriteReward: { title: "Korobi Jackpot!", text: "You found every single one. Reward: one coupon for unlimited hugs, redeemable on January 2.", photo: "" },
+  spriteReward: { title: "HARVEST’S BIG FIND!", text: "Every Harvest unit has returned with a clue. Shigechi is thrilled. Josuke has no idea how many snacks this is going to cost.", photo: "" },
   cutscene: [
     { caption: "Meanwhile, on a quiet street…", speaker: "keeper", line: "My Korobi found EVERYTHING! Coins, buttons… and this shiny pocket watch!" },
     { caption: "A shadow falls across the pavement.", speaker: "stranger", line: "Excuse me. That watch is mine. I only wish to eat my lunch in peace." },
@@ -93,7 +93,7 @@ export const content = {
   ],
 
   shop: {
-    intro: "Tsuru-ya Department Store · today's shopping list",
+    intro: "KAME YU DEPARTMENT STORE · MORIOH SHOPPING LIST",
     items: [
       { name: "One (1) braincell for Yoyo", price: "priceless", note: "Sold out. As expected." },
       { name: "Extra-large blanket", price: "¥2,400", note: "So nobody has to steal it. (He will anyway.)" },
@@ -105,7 +105,7 @@ export const content = {
   },
 
   alley: {
-    intro: "Shh… this alley isn't on any map. Raise your lantern to the wall — and whatever you do, don't look behind you.",
+    intro: "Koichi says this alley has been acting strange. There are tiny Harvest units everywhere. Follow the clues — and whatever you do, don’t look behind you.",
     hiddenMessage: "I looked for you in every street of this town before I even knew your name.",
     secretPhoto: { photo: "", caption: "The photo nobody else gets to see. (Add your secret photo.)" },
     surprise: "BOO! …Sorry. I just wanted to say: she talks about you constantly. Even to ghosts.",
@@ -123,22 +123,22 @@ export const content = {
   },
 
   coast: {
-    intro: "The lighthouse keeper says bottles wash up here when someone is thinking about you. Pull the waves back and see.",
+    intro: "A message bottle has washed up on the Morioh coast. Josuke thinks it might be another clue. Pull back the waves and investigate.",
     bottleNote: "If you're reading this: yes, I was thinking about you. I usually am.",
   },
 
-  walkerLines: ["Lovely weather for an incident!", "Have you seen those little Korobi things?", "The class president is in a MOOD today.", "Mind the ribbons, kid.", "I heard the artist on the hill is drawing someone new…", "Happy almost New Year!"],
+  walkerLines: ["Lovely weather for an incident!", "Have you seen those little Korobi things?", "Yukako is asking everyone about Yoyo.", "Keep an eye out for Harvest units.", "Rohan has shut himself in his studio again…", "Happy almost New Year!"],
 
   eggs: {
-    pool: "You stare into the school pool. Your reflection winks. You did not wink.",
-    vending: "The vending machine drops TWO drinks. One for her, obviously.",
+    pool: "You stare into the school pool. For a split second, your reflection looks like it has a Stand.",
+    vending: "The vending machine drops TWO drinks. Josuke insists one is a peace offering for Yukako.",
     boat: "A tiny boat named 'S.S. Yoyo'. It is, somehow, also late.",
-    bridge: "From the bridge you can see the whole town. It looks better with her in it.",
+    bridge: "From the bridge, you can see all of Morioh. Somewhere in town, Rohan is probably watching you.",
   },
 
   finale: {
-    episode: "Final Episode",
-    title: "The New Year's Chapter",
+    episode: "FINAL MORIOH INCIDENT",
+    title: "A NEW YEAR, A NEW STAND",
     year2026: {
       photos: [{ photo: "", caption: "Favourite photo #1" }, { photo: "", caption: "Favourite photo #2" }, { photo: "", caption: "Favourite photo #3" }],
       memories: ["(Add a favourite memory of 2026.)", "(Add another.)"],
