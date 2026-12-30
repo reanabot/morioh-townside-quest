@@ -79,6 +79,7 @@ function GameInner() {
       <MapView ref={map}>
         <SceneryLayer />
         <AmbientLayer />
+        <PolaroidLayer />
         <CharacterLayer onTalk={(line) => { sfx.click(); setBubble(`💬 “${line}”`); }} />
         <CollectibleLayer save={save} onCollect={collect} />
         <HotspotLayer save={save} onEnter={(l) => void enter(l)} onEgg={(id) => { sfx.collect(); update((s) => ({ ...s, eggs: addOnce(s.eggs, id) })); setBubble(`✨ ${content.eggs[id as keyof typeof content.eggs]}`); }} />
