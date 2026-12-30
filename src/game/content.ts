@@ -97,19 +97,19 @@ export const content = {
     intro: "KAME YU DEPARTMENT STORE · MORIOH SHOPPING LIST",
     items: [
       { name: "One (1) braincell for Yoyo", price: "priceless", note: "Sold out. As expected." },
-      { name: "Extra-large blanket", price: "¥2,400", note: "So nobody has to steal it. (He will anyway.)" },
-      { name: "Emergency snacks", price: "¥900", note: "For when she says she's 'fine'." },
-      { name: "Matching socks", price: "¥600", note: "Embarrassing. Mandatory." },
-      { name: "Alarm clock (very loud)", price: "¥1,200", note: "'Five more minutes' is over." },
+      { name: "Chopstick training kit", price: "¥2,400", note: "A long-term investment. Din Tai Fung has witnessed the struggle." },
+      { name: "Emergency anime snacks", price: "¥900", note: "For the next Bleach / Vinland Saga / JoJo marathon." },
+      { name: "Guitar picks", price: "¥600", note: "For the resident guitar boy. Serenade requests are pending." },
+      { name: "Morioh tourist map", price: "¥1,200", note: "Useful for finding the next side quest. Not useful for escaping Rohan." },
     ],
-    together: ["A ridiculous matching mug set", "A plant we promise not to kill", "Film camera for 2027", "(Add something you two want to buy)"],
+    together: ["A return trip to Din Tai Fung (chopstick rematch)", "A guitar song request", "An anime marathon", "A photo booth strip for the archive"],
   },
 
   alley: {
     intro: "Koichi says this alley has been acting strange. There are tiny Harvest units everywhere. Follow the clues — and whatever you do, don’t look behind you.",
-    hiddenMessage: "I looked for you in every street of this town before I even knew your name.",
-    secretPhoto: { photo: "", caption: "The photo nobody else gets to see. (Add your secret photo.)" },
-    surprise: "BOO! …Sorry. I just wanted to say: she talks about you constantly. Even to ghosts.",
+    hiddenMessage: "Even in a town full of Stands, the best things are still the little ways you show up for someone.",
+    secretPhoto: { photo: "", caption: "A secret Morioh memory. Add a photo from one of your favourite days together." },
+    surprise: "BOO! …Sorry. Koichi told me to stop doing that. Anyway, she notices all the little things you do. Even the chopstick struggle.",
   },
 
   park: {
@@ -120,20 +120,20 @@ export const content = {
       { who: "A suspicious cat", line: "…mrrp. (It approves of you. Probably.)" },
       { who: "A street musician", line: "This next song is for the guy who's clearly in love." },
     ],
-    secret: "Carved into the bench under the cherry tree: 'Y + R, 2026.' Somebody was here before you.",
+    secret: "Carved into the bench: 'Y + R — still collecting side quests.' Somebody left a tiny Harvest sticker beside it.",
   },
 
   coast: {
     intro: "A message bottle has washed up on the Morioh coast. Josuke thinks it might be another clue. Pull back the waves and investigate.",
-    bottleNote: "If you're reading this: yes, I was thinking about you. I usually am.",
+    bottleNote: "P.S. I still remember our first Din Tai Fung date. The chopsticks remain an unresolved mystery. Love you, Yoyo.",
   },
 
-  walkerLines: ["Lovely weather for an incident!", "Have you seen those little Korobi things?", "Yukako is asking everyone about Yoyo.", "Keep an eye out for Harvest units.", "Rohan has shut himself in his studio again…", "Happy almost New Year!"],
+  walkerLines: ["Lovely weather for a Stand incident!", "Have you seen Shigechi’s Harvest units?", "Yukako is asking Yoyo some VERY personal questions.", "Rohan has shut himself in his studio again…", "Someone said the chopstick situation is still unresolved.", "Happy New Year from Morioh!"],
 
   eggs: {
-    pool: "You stare into the school pool. For a split second, your reflection looks like it has a Stand.",
-    vending: "The vending machine drops TWO drinks. Josuke insists one is a peace offering for Yukako.",
-    boat: "A tiny boat named 'S.S. Yoyo'. It is, somehow, also late.",
+    pool: "You stare into the school pool. For a split second, your reflection looks like it has a Stand. Is that… your hair doing that?",
+    vending: "The vending machine drops TWO drinks. Josuke says one is for Yoyo after the chopstick training arc.",
+    boat: "A tiny boat named 'S.S. Chopsticks'. It has been stuck at the dock for three episodes.",
     bridge: "From the bridge, you can see all of Morioh. Somewhere in town, Rohan is probably watching you.",
   },
 
