@@ -116,11 +116,11 @@ export const content = {
 
   park: {
     encounters: [
-      { who: "An old man feeding ducks", line: "Young man, the secret is simple: listen more than you talk. Also, feed the ducks." },
-      { who: "A very serious child", line: "My sister says your girlfriend is cooler than you. I agree." },
-      { who: "A jogger", line: "Can't — stop — but — you two — are — cute!" },
-      { who: "A suspicious cat", line: "…mrrp. (It approves of you. Probably.)" },
-      { who: "A street musician", line: "This next song is for the guy who's clearly in love." },
+      { who: "Joseph Joestar", line: "Listen here, young man! A happy relationship takes patience, good timing, and knowing when to keep your mouth shut. Now, where did those ducks go?" },
+      { who: "Shizuka Joestar", line: "Mmm! (She points at Reana, then gives Yoyo a very serious little thumbs-down. Apparently, she thinks your girlfriend is cooler.)" },
+      { who: "Koichi Hirose", line: "I-I have to keep running, but… you two really do make a lovely couple! Echoes!" },
+      { who: "Stray Cat", line: "…mrrp. (A bubble floats over, gently boops Yoyo, then drifts toward Reana. It seems to approve of her.)" },
+      { who: "Okuyasu Nijimura", line: "Oi, Yoyo! This song's gotta be for you, man. You're so obviously in love it's almost embarrassing! Za Hando!" },
     ],
     secret: "Carved into the bench under the cherry tree: 'Y + R, 2026.' Somebody was here before you.",
   },
