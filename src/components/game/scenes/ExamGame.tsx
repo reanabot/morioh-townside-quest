@@ -8,12 +8,14 @@ import { Speech } from "../ui";
 /** Yukako's long black hair lashes across the screen, then spiderweb cracks appear. */
 function RibbonWhip() {
   const locks = [
-    "M-80,-40 C80,80 120,180 300,250 S540,350 1080,620",
-    "M1080,-60 C850,80 780,180 620,240 S300,360 -80,620",
-    "M-80,180 C180,120 360,220 520,300 S820,420 1080,300",
-    "M1080,180 C820,100 700,200 500,300 S180,420 -80,300",
-    "M220,-80 C260,120 420,180 500,300 S620,480 700,700",
-    "M780,-80 C700,120 600,180 500,300 S380,480 300,700",
+    "M-80 105 C120 45 220 150 390 105 S700 45 1080 115",
+    "M-80 165 C130 105 260 210 430 165 S760 105 1080 175",
+    "M-80 225 C150 165 280 270 470 225 S790 165 1080 235",
+    "M-80 285 C130 225 300 330 500 285 S810 225 1080 295",
+    "M-80 345 C150 285 330 390 540 345 S830 285 1080 355",
+    "M-80 405 C160 345 350 450 580 405 S850 345 1080 415",
+    "M-80 465 C180 405 380 510 620 465 S870 405 1080 475",
+    "M-80 525 C180 465 410 570 660 525 S900 465 1080 535",
   ];
   const cracks = [
     "M500 300 L460 245 L430 190 L390 160 L370 105",
@@ -32,10 +34,11 @@ function RibbonWhip() {
     <div className="pointer-events-none fixed inset-0 z-50 overflow-hidden" data-testid="ribbon-whip" aria-hidden="true">
       <style>{`
         @keyframes yukako-hair-sweep {
-          0% { opacity: 0; transform: scale(1.25) translate(-5%, -8%); }
-          18% { opacity: 1; }
-          58% { opacity: 1; transform: scale(1) translate(0, 0); }
-          100% { opacity: 0; transform: scale(.96) translate(2%, 3%); }
+          0% { opacity: 0; transform: translateX(-125%) skewX(-13deg); }
+          10% { opacity: 1; }
+          48% { opacity: 1; transform: translateX(0) skewX(-5deg); }
+          70% { opacity: 0; transform: translateX(125%) skewX(8deg); }
+          100% { opacity: 0; transform: translateX(125%) skewX(8deg); }
         }
         @keyframes yukako-crack {
           0%, 42% { opacity: 0; stroke-dashoffset: 900; }
@@ -47,7 +50,9 @@ function RibbonWhip() {
           49% { opacity: .75; }
           60% { opacity: .12; }
         }
-        .yukako-hair { animation: yukako-hair-sweep 1.05s cubic-bezier(.15,.75,.2,1) both; }
+        .yukako-hair { animation: yukako-hair-sweep .82s cubic-bezier(.2,.8,.25,1) both; transform-box: fill-box; transform-origin: center; }
+        .yukako-label { animation: yukako-label-in 1.05s ease-out both; }
+        @keyframes yukako-label-in { 0%, 45% { opacity: 0; } 62%, 100% { opacity: 1; } }
         .yukako-cracks { animation: yukako-crack 1.05s ease-out both; }
         .yukako-flash { animation: yukako-impact-flash 1.05s ease-out both; }
       `}</style>
@@ -64,7 +69,7 @@ function RibbonWhip() {
           {cracks.map((d, i) => <path key={`dark-${i}`} d={d} />)}
         </g>
       </svg>
-      <div className="yukako-hair absolute inset-x-0 top-[18%] text-center font-display text-5xl text-white [text-shadow:4px_4px_0_#08070b] sm:text-7xl">YUKAKO IS NOT IMPRESSED.</div>
+      <div className="yukako-label absolute inset-x-0 top-[18%] text-center font-display text-5xl text-white [text-shadow:4px_4px_0_#08070b] sm:text-7xl">YUKAKO IS NOT IMPRESSED.</div>
     </div>
   );
 }
