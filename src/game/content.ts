@@ -100,8 +100,8 @@ export const content = {
     items: [
       { name: "One (1) braincell for Yoyo", price: "priceless", note: "Priceless." },
       { name: "Extra-large blanket", price: "¥2,400", note: "So nobody has to steal it. (He will anyway.)" },
-      { name: "Emergency snacks", price: "¥900", note: "For when Yoyo pisses his gf off." },
-      { name: "More sexy clothes for Yoyo", price: "¥600", note: "A necessary wardrobe upgrade." },
+      { name: "Emergency snacks", price: " ¥900", note: "For when Yoyo pisses his gf off." },
+      { name: "More sexy clothes for Yoyo", price: "¥600", note: "you still look your best in your birthday suit" },
       { name: "Alarm clock (very loud)", price: "¥1,200", note: "so he dosent fall asleep during our calls" },
     ],
     together: ["A dog.", "Matching JJBA merch", "Film camera for 2027", "A house in the future"],
