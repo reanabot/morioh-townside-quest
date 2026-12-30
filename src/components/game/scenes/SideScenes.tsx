@@ -12,13 +12,13 @@ export function ShopList() {
     <div className="panel mx-auto max-w-md p-4 font-bold">
       <h2 className="border-b-2 border-dashed border-ink pb-2 text-center font-display text-2xl">{intro}</h2>
       <ul className="divide-y-2 divide-dashed divide-ink">
-        {items.map((it, i) => { const on = save.shop.includes(i); return (
+        {items.map((it, i) => { const on = i === 4 || save.shop.includes(i); return (
           <li key={i} className="py-2">
             <label className="grid cursor-pointer grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-2">
-              <input type="checkbox" className="h-5 w-5 accent-pop-pink" checked={on} onChange={() => { sfx.click(); update((s) => ({ ...s, shop: on ? s.shop.filter((x) => x !== i) : [...s.shop, i] })); }} />
-              <span className={on ? "line-through" : ""}>{it.name}</span><span>{it.price}</span>
+              <input type="checkbox" className="h-5 w-5 accent-pop-pink" checked={on} disabled={i === 4} onChange={() => { sfx.click(); update((s) => ({ ...s, shop: on ? s.shop.filter((x) => x !== i) : [...s.shop, i] })); }} />
+              <span className={on ? "line-through" : ""}>{it.name}{i === 2 || i === 4 ? it.price : ` ${it.price}`}</span>
             </label>
-            {on && <p className="kz-pop ml-7 text-sm text-pop-purple">→ {it.note}</p>}
+            {on && i !== 4 && <p className="kz-pop ml-7 text-sm text-pop-purple">→ {it.note}</p>}
           </li>); })}
       </ul>
       <h3 className="mt-3 font-display text-xl text-pop-pink">Things we want to buy together</h3>
