@@ -99,3 +99,28 @@ export function Coast() {
 }
 
 
+
+
+/** Super Fly: the canon transmission-tower location from Diamond is Unbreakable. */
+export function SuperFly() {
+  return (
+    <div className="space-y-3">
+      <div className="panel overflow-hidden bg-pop-purple p-4 text-center text-paper">
+        <p className="font-display text-xs tracking-[0.25em] text-pop-yellow">MORIOH OUTSKIRTS · STAND INCIDENT</p>
+        <h2 className="mt-1 font-display text-3xl">SUPER FLY</h2>
+        <p className="text-sm font-bold">THE TRANSMISSION TOWER</p>
+        <svg viewBox="0 0 240 210" role="img" aria-label="Stylised transmission tower" className="mx-auto mt-3 h-48 w-full max-w-xs">
+          <path d="M120 12 L42 192 M120 12 L198 192 M42 192 H198 M68 132 H172 M85 91 H155 M101 52 H139 M55 160 H185 M72 124 L168 124 M87 91 L153 91 M103 52 L137 52" fill="none" stroke="#fffdf5" strokeWidth="4" strokeLinejoin="round" />
+          <path d="M120 12 L120 192 M42 192 L168 124 M198 192 L72 124 M68 132 L155 52 M172 132 L85 52" fill="none" stroke="#f4d66b" strokeWidth="2.5" />
+          <path d="M25 192 H215" stroke="#fffdf5" strokeWidth="3" />
+          <path d="M35 38 Q120 4 205 38 M50 55 Q120 25 190 55" fill="none" stroke="#f4d66b" strokeWidth="2" strokeDasharray="5 5" />
+          <text x="120" y="207" fill="#fffdf5" fontSize="9" textAnchor="middle" letterSpacing="2">SUPER FLY</text>
+        </svg>
+      </div>
+      <div className="panel p-4">
+        <p className="font-bold">An abandoned transmission tower stands on the outskirts of Morioh. It isn't quite abandoned: Toyohiro Kanedaichi lives inside, bound to the strange Stand known as Super Fly.</p>
+        <p className="mt-2 text-sm">In Part 4, the tower itself is the Stand's territory. This stop is a canon-location visit; the relationship mystery you're solving remains your own story.</p>
+      </div>
+    </div>
+  );
+}
