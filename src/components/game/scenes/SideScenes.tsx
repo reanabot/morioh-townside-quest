@@ -18,7 +18,7 @@ export function ShopList() {
               <input type="checkbox" className="h-5 w-5 accent-pop-pink" checked={on} disabled={i === 4} onChange={() => { sfx.click(); update((s) => ({ ...s, shop: on ? s.shop.filter((x) => x !== i) : [...s.shop, i] })); }} />
               <span className={on ? "line-through" : ""}>{it.name}{i === 2 || i === 4 ? it.price : ` ${it.price}`}</span>
             </label>
-            {on && i !== 4 && <p className="kz-pop ml-7 text-sm text-pop-purple">→ {it.note}</p>}
+            {on && <p className="kz-pop ml-7 text-sm text-pop-purple">→ {it.note}</p>}
           </li>); })}
       </ul>
       <h3 className="mt-3 font-display text-xl text-pop-pink">Things we want to buy together</h3>
