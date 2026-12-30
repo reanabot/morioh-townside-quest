@@ -18,14 +18,16 @@ export const content = {
   mapImage: "",
 
   cast: {
+    // Character portraits are used in every in-game "Add artwork" portrait slot.
+    // Yoyo's portrait is intentionally left blank for a personal photo.
     player: { name: "Yoyo", role: "The Protagonist", art: "" },
-    mender: { name: "Josuke Higashikata", role: "Stand User · Crazy Diamond", art: "" },
-    examiner: { name: "Yukako Yamagishi", role: "Stand User · Love Deluxe · Chief Interrogator", art: "" },
-    artist: { name: "Rohan Kishibe", role: "Manga Artist · Stand User · Heaven’s Door", art: "" },
-    ghost: { name: "Koichi Hirose", role: "Josuke’s friend · the voice of reason", art: "" },
-    reimi: { name: "Reimi Sugimoto", role: "Ghost · Guardian of Ghost Girl’s Alley", art: "" },
-    keeper: { name: "Shigekiyo Yangu (Shigechi)", role: "Stand User · Harvest", art: "" },
-    stranger: { name: "Okuyasu Nijimura", role: "Stand User · The Hand", art: "" },
+    mender: { name: "Josuke Higashikata", role: "Stand User · Crazy Diamond", art: "https://ogre.natalie.mu/media/news/comic/2016/0219/jojo_visual07.jpg?imdensity=1&impolicy=hq&imwidth=1460" },
+    examiner: { name: "Yukako Yamagishi", role: "Stand User · Love Deluxe · Chief Interrogator", art: "https://ami.animecharactersdatabase.com/uploads/chars/8148-1013672314.png" },
+    artist: { name: "Rohan Kishibe", role: "Manga Artist · Stand User · Heaven’s Door", art: "https://ogre.natalie.mu/media/news/comic/2016/0219/jojo_visual03.jpg?imwidth=750" },
+    ghost: { name: "Koichi Hirose", role: "Josuke’s friend · the voice of reason", art: "https://ogre.natalie.mu/media/news/comic/2016/0219/jojo_visual010.jpg?imdensity=1&impolicy=lt&imwidth=1200" },
+    reimi: { name: "Reimi Sugimoto", role: "Ghost · Guardian of Ghost Girl’s Alley", art: "https://huiji-thumb.huijistatic.com/jojo/uploads/thumb/b/b8/Reimi_AV.webp/573px-Reimi_AV.webp.png" },
+    keeper: { name: "Shigekiyo Yangu (Shigechi)", role: "Stand User · Harvest", art: "https://static.jojowiki.com/images/1/14/latest/20191015215914/Shigechi_KeyArt.png" },
+    stranger: { name: "Okuyasu Nijimura", role: "Stand User · The Hand", art: "https://static.jojowiki.com/images/thumb/8/80/latest/20210907213301/Okuyasu_Nijimura_Infobox_Anime.png/400px-Okuyasu_Nijimura_Infobox_Anime.png" },
   },
 
   intro: {
