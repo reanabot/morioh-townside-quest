@@ -4,7 +4,7 @@ import { useGame } from "@/game/store";
 import { sfx } from "@/game/sound";
 import { PhotoSlot, Speech } from "../ui";
 
-/** Department store: the shopping list. */
+/** Kameyu Market: the shopping list. */
 export function ShopList() {
   const { save, update } = useGame();
   const { items, together, intro } = content.shop;
@@ -80,7 +80,7 @@ export function Park() {
   );
 }
 
-/** Lighthouse Point: a message in a bottle. */
+/** Morioh Port: a message in a bottle. */
 export function Coast() {
   const { intro, bottleNote } = content.coast;
   const [pulls, setPulls] = useState(0);
