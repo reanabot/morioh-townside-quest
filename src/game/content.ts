@@ -49,7 +49,7 @@ export const content = {
       { q: "Where did you two go on your first date?", options: ["Din Tai Fung", "A cinema", "Your house", "Bugis (Solace)"], answer: 3, right: "Bugis. Solace. Finally, someone who remembers the actual first date.", wrong: "WRONG! How did you forget where it all started?!" },
       { q: "What is one skill Yoyo is still expected to master?", options: ["Using chopsticks properly", "Being a better cook than Reana", "Staying awake late at night", "Double chin"], answer: 0, right: "FINALLY. Perhaps one day he will defeat the chopsticks.", wrong: "The chopsticks remain undefeated. Disappointing." },
       { q: "Which game has Reana learnt to play for Yoyo on Roblox?", options: ["Bridger Western", "Those Who Remain", "DIY SOAP Game", "Dress to Impress"], answer: 0, right: "Correct. You have been paying attention.", wrong: "Rohan is writing down that you need to listen more carefully." },
-      { q: "Which of these is part of Yoyo's anime and manga interests?", options: ["Bleach", "Pokémon only", "Sailor Moon only", "None of the above"], answer: 0, right: "Bleach! One point. Yukako is keeping score.", wrong: "Wrong. That is literally on the list." },
+      { q: "Which is Reana's favourite thing to watch?", options: ["JJBA", "Modern Family", "Brooklyn Nine-Nine", "Bunny Girl Senpai"], answer: 1, right: "Modern Family! You know Reana well.", wrong: "Wrong. Reana is judging your TV taste now." },
       { q: "On what date did you two become official?", options: ["9 November", "1 January", "14 February", "25 December"], answer: 0, right: "9 November. A date worth remembering.", wrong: "YOU FORGOT THE DAY?! Reana is going to hear about this." },
     ],
     ratings: [
