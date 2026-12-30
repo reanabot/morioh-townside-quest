@@ -6,7 +6,7 @@ import { LOCATIONS, SPRITE_SPOTS, type Location, type LocationId } from "@/game/
 import { sfx } from "@/game/sound";
 import { Hud } from "./Hud";
 import { MapView, type MapHandle } from "./MapView";
-import { AmbientLayer, CharacterLayer, CollectibleLayer, HotspotLayer, SceneryLayer } from "./MapLayers";
+import { AmbientLayer, CharacterLayer, CollectibleLayer, HotspotLayer, PolaroidLayer, SceneryLayer } from "./MapLayers";
 import { PhotoSlot, SceneShell, Speech } from "./ui";
 import { RestoreGame } from "./scenes/RestoreGame";
 import { ExamGame } from "./scenes/ExamGame";
