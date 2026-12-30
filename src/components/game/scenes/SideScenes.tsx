@@ -16,7 +16,7 @@ export function ShopList() {
           <li key={i} className="py-2">
             <label className="grid cursor-pointer grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-2">
               <input type="checkbox" className="h-5 w-5 accent-pop-pink" checked={on} onChange={() => { sfx.click(); update((s) => ({ ...s, shop: on ? s.shop.filter((x) => x !== i) : [...s.shop, i] })); }} />
-              <span className={on && i !== 4 ? "line-through" : ""}>{it.name}{i === 2 ? it.price : ` ${it.price}`}</span>
+              <span className={on ? "line-through" : ""}>{it.name}{i === 2 ? it.price : ` ${it.price}`}</span>
             </label>
             {on && <p className="kz-pop ml-7 text-sm text-pop-purple">→ {it.note}</p>}
           </li>); })}
