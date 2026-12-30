@@ -72,7 +72,7 @@ export const content = {
     ],
   },
 
-  /** One surprise per Korobi on the map (12 of them, in order). */
+  /** One surprise per Harvest on the map (12 of them, in order). */
   sprites: [
     { type: "Compliment", text: "Your laugh is my favourite sound in this whole town.", photo: "" },
     { type: "Compliment", text: "I'd pick you in every version of this game.", photo: "" },
@@ -89,9 +89,9 @@ export const content = {
   ],
   spriteReward: { title: "HARVEST’S BIG FIND!", text: "Every Harvest unit has returned with a clue. Shigechi is thrilled. Josuke has no idea how many snacks this is going to cost.", photo: "" },
   cutscene: [
-    { caption: "Meanwhile, on a quiet street…", speaker: "keeper", line: "My Korobi found EVERYTHING! Coins, buttons… and this shiny pocket watch!" },
+    { caption: "Meanwhile, on a quiet street…", speaker: "keeper", line: "My Harvest found EVERYTHING! Coins, buttons… and this shiny pocket watch!" },
     { caption: "A shadow falls across the pavement.", speaker: "stranger", line: "Excuse me. That watch is mine. I only wish to eat my lunch in peace." },
-    { caption: "The Korobi line up. Very politely.", speaker: "keeper", line: "Sorry, mister! Here — they polished it for you too." },
+    { caption: "The Harvest line up. Very politely.", speaker: "keeper", line: "Sorry, mister! Here — they polished it for you too." },
     { caption: "The stranger bows, and is gone before anyone blinks.", speaker: "keeper", line: "…Weird guy. Anyway! All my treasures go to Yoyo now!" },
   ],
 
@@ -130,7 +130,7 @@ export const content = {
     bottleNote: "If you're reading this: yes, I was thinking about you. I usually am.",
   },
 
-  walkerLines: ["Lovely weather for an incident!", "Have you seen those little Korobi things?", "Yukako is asking everyone about Yoyo.", "Keep an eye out for Harvest units.", "Rohan has shut himself in his studio again…", "Happy almost New Year!"],
+  walkerLines: ["Lovely weather for an incident!", "Have you seen those little Harvest things?", "Yukako is asking everyone about Yoyo.", "Keep an eye out for Harvest units.", "Rohan has shut himself in his studio again…", "Happy almost New Year!"],
 
   eggs: {
     pool: "You stare into the school pool. For a split second, your reflection looks like it has a Stand.",
