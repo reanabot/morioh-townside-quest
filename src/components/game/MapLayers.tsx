@@ -11,74 +11,6 @@ export function SceneryLayer() {
   return <img src={content.mapImage || mapAsset.url} alt={`Overhead map of ${content.town}`} draggable={false} fetchPriority="high" className="absolute inset-0 h-full w-full" />;
 }
 
-
-/** Part 4 landmark motion: each hotspot gets a visual cue tied to its actual Morioh event. */
-export function LandmarkMotionLayer() {
-  return (
-    <svg viewBox={VB} className={layer} aria-hidden="true">
-      {/* Josuke's Part 4 family home: detached suburban house and garage. */}
-      <g transform="translate(690 212)" className="p4-residence">
-        <path d="M-38 -3 L0 -30 L38 -3 V27 H-38 Z" fill="#fffdf5" stroke="#211b2b" strokeWidth="3" strokeLinejoin="round" />
-        <path d="M-43 -3 L0 -35 L43 -3" fill="none" stroke="#d94b79" strokeWidth="5" strokeLinejoin="round" />
-        <rect x="-8" y="5" width="16" height="22" fill="#78bfc0" stroke="#211b2b" strokeWidth="2.5" />
-        <rect x="-31" y="3" width="13" height="12" fill="#f2d88b" stroke="#211b2b" strokeWidth="2" />
-        <rect x="18" y="3" width="13" height="12" fill="#f2d88b" stroke="#211b2b" strokeWidth="2" />
-        <path d="M-46 28 H46" stroke="#211b2b" strokeWidth="3" />
-      </g>
-      {/* Budogaoka High: school gate and fluttering pennant */}
-      <g transform="translate(165 100)" className="p4-school">
-        <path d="M-39 18 V-13 H39 V18 M-46 18 H46 M-30 -13 V-25 H30 V-13" fill="none" stroke="#211b2b" strokeWidth="4" strokeLinejoin="round" />
-        <path d="M-10 -25 V-43 L15 -37 L-10 -31" fill="#d94b79" stroke="#211b2b" strokeWidth="2" className="p4-flag" />
-        <path d="M-19 18 V-3 H19 V18" fill="#f2d88b" stroke="#211b2b" strokeWidth="2.5" />
-      </g>
-      {/* Rohan's home: manga pages flutter in the breeze */}
-      <g transform="translate(540 110)" className="p4-pages">
-        <path d="M-30 -8 Q-14 -18 0 -7 V20 Q-14 9 -30 17 Z M0 -7 Q14 -18 30 -8 V17 Q14 9 0 20 Z" fill="#fffdf5" stroke="#211b2b" strokeWidth="2.5" />
-        <path d="M-22 -1 L-7 -5 M-22 6 L-7 2 M8 -5 L23 -1 M8 2 L23 6" stroke="#211b2b" strokeWidth="1.5" />
-        <path d="M-38 -22 l-8 -7 M38 -22 l8 -7" stroke="#d94b79" strokeWidth="3" strokeLinecap="round" />
-      </g>
-      {/* Kameyu Market: striped awning gently bobs */}
-      <g transform="translate(190 490)" className="p4-awning">
-        <path d="M-36 -4 L-28 -25 H28 L36 -4 Z" fill="#f2d88b" stroke="#211b2b" strokeWidth="2.5" />
-        {[-22,-7,8,23].map((x) => <path key={x} d={`M${x} -24 L${x-3} -4`} stroke="#d94b79" strokeWidth="5" />)}
-        <path d="M-30 -4 V19 H30 V-4" fill="#fffdf5" stroke="#211b2b" strokeWidth="2.5" />
-        <rect x="-10" y="3" width="20" height="16" fill="#78bfc0" stroke="#211b2b" strokeWidth="2" />
-      </g>
-      {/* Angelo Rock: the famous landmark has a subtle, eerie pulse */}
-      <g transform="translate(580 690)" className="p4-rock">
-        <path d="M-34 22 L-28 -8 L-12 -29 L4 -20 L19 -34 L32 -7 L36 22 Z" fill="#85828c" stroke="#211b2b" strokeWidth="3" strokeLinejoin="round" />
-        <path d="M-15 -14 L-4 -5 L8 -12 L19 -3" fill="none" stroke="#fffdf5" strokeWidth="2" opacity=".8" />
-        <ellipse cx="0" cy="24" rx="42" ry="7" fill="#211b2b" opacity=".2" />
-        <circle r="47" fill="none" stroke="#d94b79" strokeWidth="2" className="p4-aura" />
-      </g>
-      {/* Ghost Girl's Alley: a thin spirit-light curls around the alley entrance */}
-      <g transform="translate(255 735)" className="p4-ghost">
-        <path d="M-28 28 V-26 H-13 V-4 H13 V-26 H28 V28" fill="none" stroke="#fffdf5" strokeWidth="3" strokeLinecap="round" />
-        <path d="M-5 16 C-25 0 8 -3 -3 -20 C-13 -34 13 -38 9 -17 C6 -3 26 -7 18 12" fill="none" stroke="#b9a2e8" strokeWidth="4" strokeLinecap="round" className="p4-wisp" />
-        <circle cx="0" cy="-28" r="3" fill="#fffdf5" className="p4-glow" />
-      </g>
-      {/* Morioh Port: harbour water ripples */}
-      <g transform="translate(935 855)" className="p4-port">
-        {[0,1,2].map((i) => <path key={i} d={`M-36 ${-12+i*13} q9 -6 18 0 t18 0 t18 0`} fill="none" stroke="#fffdf5" strokeWidth="3" strokeLinecap="round" style={{ animationDelay: `${i*.45}s` }} />)}
-        <path d="M-8 -35 V-15 L22 -15 L-8 -35 M-8 -35 L-8 14" fill="none" stroke="#211b2b" strokeWidth="2.5" />
-      </g>
-      {/* Morioh Station: the station clock ticks above the entrance. */}
-      <g transform="translate(500 478)" className="p4-station">
-        <path d="M-36 16 V-12 H36 V16 M-43 16 H43 M-29 -12 L0 -28 L29 -12" fill="#fffdf5" stroke="#211b2b" strokeWidth="3" strokeLinejoin="round" />
-        <circle cx="0" cy="-15" r="7" fill="#f2d88b" stroke="#211b2b" strokeWidth="2" />
-        <path d="M0 -19 V-15 L3 -13" stroke="#211b2b" strokeWidth="1.5" strokeLinecap="round" />
-        <path d="M-9 16 V1 H9 V16" fill="#78bfc0" stroke="#211b2b" strokeWidth="2" />
-      </g>
-      {/* Super Fly: the transmission tower's warning beacon flashes */}
-      <g transform="translate(830 340)" className="p4-tower">
-        <path d="M0 -42 L-28 35 H28 Z M-20 9 H20 M-14 -8 H14 M-8 -25 H8 M-28 35 H28" fill="none" stroke="#211b2b" strokeWidth="3" strokeLinejoin="round" />
-        <path d="M-18 -8 H18 M-23 8 H23" stroke="#211b2b" strokeWidth="2" />
-        <circle cy="-45" r="5" fill="#e65a55" className="p4-beacon" />
-      </g>
-    </svg>
-  );
-}
-
 /** Layer 2: roads and environmental objects — lamps, water, drifting cloud shadows. */
 export function AmbientLayer() {
   return (
@@ -121,18 +53,10 @@ export function CharacterLayer({ onTalk }: { onTalk: (line: string) => void }) {
         <g key={i} className="pointer-events-auto cursor-pointer" role="button" aria-label="Talk to a passer-by" onClick={() => onTalk(content.walkerLines[i % content.walkerLines.length] ?? "…")}>
           <animateMotion dur={`${w.dur}s`} repeatCount="indefinite" rotate="auto" path={w.path} />
           <circle r="12" fill="transparent" />
-          <ellipse cx="0" cy="9" rx="7" ry="3" className="fill-ink" opacity="0.2" />
-          <g className="kz-person-legs" fill="none" stroke="#211b2b" strokeWidth="2.4" strokeLinecap="round">
-            <path d="M-2 3 L-4 10" className="kz-leg-a" />
-            <path d="M2 3 L5 10" className="kz-leg-b" />
-          </g>
-          <path d="M-4 -3 Q-6 -1 -5 5 L5 5 Q6 -1 4 -3 L2 -5 H-2 Z" className={`${w.coat} stroke-ink`} strokeWidth="1.3" />
-          <g className="kz-person-arms" fill="none" stroke="#211b2b" strokeWidth="2" strokeLinecap="round">
-            <path d="M-4 -2 L-7 3" className="kz-arm-a" />
-            <path d="M4 -2 L7 3" className="kz-arm-b" />
-          </g>
-          <path d="M-4 -8 Q-4 -13 0 -13 Q5 -13 5 -8 L4 -3 Q0 0 -4 -3 Z" fill="#f1c6a6" stroke="#211b2b" strokeWidth="1.2" />
-          <path d="M-5 -8 Q-6 -15 1 -15 Q7 -14 5 -7 L2 -9 L-2 -8 L-4 -5 Z" className={`${w.hair} stroke-ink`} strokeWidth="1.2" />
+          <ellipse cx="1" cy="1.5" rx="5" ry="8" className="fill-ink" opacity="0.25" />
+          <g className="kz-feet"><rect x="-1" y="-5.5" width="4" height="3" rx="1.5" className="fill-ink" /><rect x="-3" y="2.5" width="4" height="3" rx="1.5" className="fill-ink" /></g>
+          <ellipse rx="4.2" ry="7" className={`${w.coat} stroke-ink`} strokeWidth="1.2" />
+          <circle r="3.8" className={`${w.hair} stroke-ink`} strokeWidth="1.2" />
         </g>
       ))}
       <g opacity="0.9"><animateMotion dur="34s" repeatCount="indefinite" rotate="auto" path="M-40,960 Q300,880 520,950 T1040,900" /><path d="M-8,0 Q-4,-6 0,0 Q4,-6 8,0" className="fill-none stroke-paper" strokeWidth="2.4" strokeLinecap="round" /></g>
