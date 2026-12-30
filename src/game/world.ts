@@ -1,17 +1,17 @@
-/** Map geometry in map units (0–1000 across the town picture). Adjust if you swap the map image. */
+/** Part 4 Morioh landmarks positioned on the current illustrated town map (0–1000 map units). */
 export type LocationId = "mender" | "school" | "studio" | "store" | "park" | "alley" | "coast" | "square" | "tower";
 
 export type Location = { id: LocationId; name: string; district: string; x: number; y: number; r: number; episode: string; title: string; icon: string };
 
 export const LOCATIONS: Location[] = [
-  { id: "mender", name: "Josuke’s House", district: "Residential District", x: 690, y: 212, r: 52, episode: "EPISODE 2", title: "Crazy Diamond Repairs the Clues", icon: "💎" },
-  { id: "school", name: "Budogaoka High", district: "School District", x: 165, y: 100, r: 82, episode: "EPISODE 3", title: "Yukako’s Test of Love", icon: "💗" },
-  { id: "studio", name: "Rohan’s House", district: "Hillside Neighbourhood", x: 540, y: 110, r: 62, episode: "EPISODE 4", title: "Heaven’s Door: The Yoyo Files", icon: "📖" },
-  { id: "store", name: "Kame Yu Department Store", district: "Commercial District", x: 190, y: 490, r: 88, episode: "MORIOH SIDE CASE", title: "A Very Bizarre Shopping Trip", icon: "🛍️" },
-  { id: "park", name: "Angelo Rock", district: "Jozenji District", x: 580, y: 690, r: 68, episode: "DIAMOND IS UNBREAKABLE · ANGELO ROCK", title: "A Strange Local Landmark", icon: "🪨" },
-  { id: "alley", name: "Ghost Girl’s Alley", district: "Old Town", x: 255, y: 735, r: 44, episode: "DIAMOND IS UNBREAKABLE · EPISODE 17", title: "Reimi Sugimoto’s Warning", icon: "👻" },
-  { id: "coast", name: "Morioh Port", district: "Harbour District", x: 935, y: 855, r: 50, episode: "DIAMOND IS UNBREAKABLE · MORIOH PORT", title: "A Message from the Harbour", icon: "⚓" },
-  { id: "square", name: "Morioh Station", district: "Station District", x: 500, y: 478, r: 74, episode: "PROJECT MORIOH · FINAL CHAPTER", title: "A New Year in Morioh", icon: "🚉" },
+  { id: "mender", name: "Higashikata Residence", district: "Jozenji", x: 690, y: 212, r: 52, episode: "DIAMOND IS UNBREAKABLE · HIGASHIKATA RESIDENCE", title: "Crazy Diamond Repairs the Clues", icon: "💎" },
+  { id: "school", name: "Budogaoka High School", district: "Budogaoka", x: 165, y: 100, r: 82, episode: "DIAMOND IS UNBREAKABLE · BUDOGAOKA HIGH", title: "Yukako’s Test of Love", icon: "💗" },
+  { id: "studio", name: "Rohan’s House", district: "Kotodai · Block 2", x: 540, y: 110, r: 62, episode: "DIAMOND IS UNBREAKABLE · ROHAN KISHIBE", title: "Heaven’s Door: The Yoyo Files", icon: "📖" },
+  { id: "store", name: "Kameyu Market", district: "Morioh · Shopping District", x: 190, y: 490, r: 88, episode: "DIAMOND IS UNBREAKABLE · KAMEYU MARKET", title: "A Very Bizarre Shopping Trip", icon: "🛍️" },
+  { id: "park", name: "Angelo Rock", district: "Jozenji", x: 580, y: 690, r: 68, episode: "DIAMOND IS UNBREAKABLE · ANGELO ROCK", title: "A Strange Local Landmark", icon: "🪨" },
+  { id: "alley", name: "Ghost Girl’s Alley", district: "Kotodai · near Owson", x: 255, y: 735, r: 44, episode: "DIAMOND IS UNBREAKABLE · EPISODE 17", title: "Reimi Sugimoto’s Warning", icon: "👻" },
+  { id: "coast", name: "Morioh Port", district: "Morioh Harbour", x: 935, y: 855, r: 50, episode: "DIAMOND IS UNBREAKABLE · MORIOH PORT", title: "A Message from the Harbour", icon: "⚓" },
+  { id: "square", name: "Morioh Station", district: "Station Square", x: 500, y: 478, r: 74, episode: "DIAMOND IS UNBREAKABLE · MORIOH STATION", title: "A New Year in Morioh", icon: "🚉" },
   { id: "tower", name: "Super Fly · Transmission Tower", district: "Morioh Outskirts", x: 830, y: 340, r: 58, episode: "DIAMOND IS UNBREAKABLE · SUPER FLY", title: "The Man Living in a Tower", icon: "🗼" },
 ];
 
