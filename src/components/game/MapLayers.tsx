@@ -1,7 +1,7 @@
 import mapAsset from "@/assets/kazenami-town-map.webp.asset.json";
 import { content } from "@/game/content";
 import { isUnlocked, type Save } from "@/game/progress";
-import { EGGS, LAMPS, LOCATIONS, SPRITE_SPOTS, WALKERS, WAVES, type Location } from "@/game/world";
+import { EGGS, LAMPS, LOCATIONS, POLAROIDS, SPRITE_SPOTS, WALKERS, WAVES, type Location } from "@/game/world";
 
 const layer = "pointer-events-none absolute inset-0 h-full w-full";
 const VB = "0 0 1000 1000";
@@ -23,6 +23,24 @@ export function AmbientLayer() {
         </g>
       ))}
       {[120, 480, 800].map((y, i) => <ellipse key={y} className="kz-cloud fill-ink" style={{ animationDelay: `${-i * 24}s` }} cx="0" cy={y} rx="140" ry="60" opacity="0.1" />)}
+    </svg>
+  );
+}
+
+
+/** Character Polaroids pinned around the town map. */
+export function PolaroidLayer() {
+  return (
+    <svg viewBox={VB} className={layer} aria-hidden="true">
+      {POLAROIDS.map((p) => (
+        <g key={p.id} transform={`translate(${p.x} ${p.y}) rotate(${p.rotate} 36 44)`}>
+          <rect x="0" y="0" width="72" height="88" rx="1.5" fill="#fffdf5" stroke="#211b2b" strokeWidth="2.2" />
+          <rect x="5" y="5" width="62" height="60" fill="#e8e0d2" />
+          <image href={p.image} x="5" y="5" width="62" height="60" preserveAspectRatio="xMidYMid slice" />
+          <text x="36" y="78" textAnchor="middle" fill="#211b2b" style={{ fontFamily: "var(--font-display)", fontSize: 9, letterSpacing: 0.8 }}>{p.name}</text>
+          <path d="M27 0 L45 0 L43 7 L29 7 Z" fill="#f2d88b" opacity="0.9" />
+        </g>
+      ))}
     </svg>
   );
 }
