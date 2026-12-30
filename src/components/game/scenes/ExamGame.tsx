@@ -5,17 +5,66 @@ import { addOnce, useGame } from "@/game/store";
 import { sfx } from "@/game/sound";
 import { Speech } from "../ui";
 
-/** The examiner's ribbons lash across the whole screen on a wrong answer. */
+/** Yukako's long black hair lashes across the screen, then spiderweb cracks appear. */
 function RibbonWhip() {
+  const locks = [
+    "M-80,-40 C80,80 120,180 300,250 S540,350 1080,620",
+    "M1080,-60 C850,80 780,180 620,240 S300,360 -80,620",
+    "M-80,180 C180,120 360,220 520,300 S820,420 1080,300",
+    "M1080,180 C820,100 700,200 500,300 S180,420 -80,300",
+    "M220,-80 C260,120 420,180 500,300 S620,480 700,700",
+    "M780,-80 C700,120 600,180 500,300 S380,480 300,700",
+  ];
+  const cracks = [
+    "M500 300 L460 245 L430 190 L390 160 L370 105",
+    "M460 245 L390 260 L340 235 L285 245 L240 215",
+    "M430 190 L455 130 L440 75 L465 25",
+    "M500 300 L560 255 L610 250 L655 205 L710 195",
+    "M560 255 L585 315 L640 350 L660 410",
+    "M610 250 L635 190 L690 150 L720 95",
+    "M500 300 L470 365 L420 405 L390 470 L350 520",
+    "M470 365 L520 415 L535 475 L580 530",
+    "M500 300 L555 345 L600 390 L665 420 L720 480",
+    "M390 160 L335 120 L300 70",
+    "M710 195 L770 220 L820 205 L875 240",
+  ];
   return (
-    <div className="pointer-events-none fixed inset-0 z-50" data-testid="ribbon-whip">
-      <div className="kz-flash absolute inset-0 bg-pop-red" />
-      <svg viewBox="0 0 1000 600" preserveAspectRatio="none" className="kz-whip absolute inset-0 h-full w-full">
-        {["M-50,80 C200,300 400,-80 620,260 S900,520 1080,340", "M1060,60 C760,160 640,520 380,300 S120,120 -60,480", "M-60,560 C260,360 480,640 700,380 S940,60 1070,200"].map((d, i) => (
-          <path key={i} d={d} className="fill-none stroke-pop-red" strokeWidth={26 - i * 5} strokeLinecap="round" style={{ animationDelay: `${i * 0.08}s`, filter: "drop-shadow(5px 5px 0 var(--ink))" }} />
-        ))}
+    <div className="pointer-events-none fixed inset-0 z-50 overflow-hidden" data-testid="ribbon-whip" aria-hidden="true">
+      <style>{`
+        @keyframes yukako-hair-sweep {
+          0% { opacity: 0; transform: scale(1.25) translate(-5%, -8%); }
+          18% { opacity: 1; }
+          58% { opacity: 1; transform: scale(1) translate(0, 0); }
+          100% { opacity: 0; transform: scale(.96) translate(2%, 3%); }
+        }
+        @keyframes yukako-crack {
+          0%, 42% { opacity: 0; stroke-dashoffset: 900; }
+          58% { opacity: 1; stroke-dashoffset: 0; }
+          100% { opacity: 1; stroke-dashoffset: 0; }
+        }
+        @keyframes yukako-impact-flash {
+          0%, 45%, 100% { opacity: 0; }
+          49% { opacity: .75; }
+          60% { opacity: .12; }
+        }
+        .yukako-hair { animation: yukako-hair-sweep 1.05s cubic-bezier(.15,.75,.2,1) both; }
+        .yukako-cracks { animation: yukako-crack 1.05s ease-out both; }
+        .yukako-flash { animation: yukako-impact-flash 1.05s ease-out both; }
+      `}</style>
+      <div className="yukako-flash absolute inset-0 bg-white" />
+      <svg viewBox="0 0 1000 600" preserveAspectRatio="none" className="absolute inset-0 h-full w-full">
+        <g className="yukako-hair" fill="none" stroke="#08070b" strokeLinecap="round" strokeLinejoin="round">
+          {locks.map((d, i) => <path key={i} d={d} strokeWidth={i < 2 ? 34 : 19} style={{ filter: "drop-shadow(3px 4px 0 rgba(255,255,255,.2))", opacity: 0.98 }} />)}
+          {locks.slice(0, 4).map((d, i) => <path key={`shine-${i}`} d={d} stroke="#29252d" strokeWidth="3" opacity=".8" />)}
+        </g>
+        <g className="yukako-cracks" fill="none" stroke="#fff" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" strokeDasharray="900" filter="drop-shadow(2px 2px 0 #09070c)">
+          {cracks.map((d, i) => <path key={i} d={d} />)}
+        </g>
+        <g className="yukako-cracks" fill="none" stroke="#111" strokeWidth="1.5" strokeLinecap="round" strokeDasharray="900">
+          {cracks.map((d, i) => <path key={`dark-${i}`} d={d} />)}
+        </g>
       </svg>
-      <div className="kz-slam absolute inset-0 flex items-center justify-center font-display text-7xl text-paper [text-shadow:5px_5px_0_var(--ink)] sm:text-9xl">WRONG!!</div>
+      <div className="yukako-hair absolute inset-x-0 top-[18%] text-center font-display text-5xl text-white [text-shadow:4px_4px_0_#08070b] sm:text-7xl">YUKAKO IS NOT IMPRESSED.</div>
     </div>
   );
 }
