@@ -98,13 +98,13 @@ export const content = {
   shop: {
     intro: "KAME YU DEPARTMENT STORE · MORIOH SHOPPING LIST",
     items: [
-      { name: "One (1) braincell for Yoyo", price: "priceless", note: "Sold out. As expected." },
+      { name: "One (1) braincell for Yoyo", price: "priceless", note: "Priceless." },
       { name: "Extra-large blanket", price: "¥2,400", note: "So nobody has to steal it. (He will anyway.)" },
-      { name: "Emergency snacks", price: "¥900", note: "For when she says she's 'fine'." },
-      { name: "Matching socks", price: "¥600", note: "Embarrassing. Mandatory." },
+      { name: "Emergency snacks", price: "¥900", note: "Emergency supplies." },
+      { name: "Matching JJBA merch", price: "¥600", note: "Matching is mandatory." },
       { name: "Alarm clock (very loud)", price: "¥1,200", note: "'Five more minutes' is over." },
     ],
-    together: ["A ridiculous matching mug set", "A plant we promise not to kill", "Film camera for 2027", "(Add something you two want to buy)"],
+    together: ["A dog.", "Matching JJBA merch", "Film camera for 2027", "A house in the future"],
   },
 
   alley: {
