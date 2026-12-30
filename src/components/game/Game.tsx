@@ -11,7 +11,7 @@ import { PhotoSlot, SceneShell, Speech } from "./ui";
 import { RestoreGame } from "./scenes/RestoreGame";
 import { ExamGame } from "./scenes/ExamGame";
 import { Manuscript } from "./scenes/Manuscript";
-import { Alley, Coast, Park, ShopList } from "./scenes/SideScenes";
+import { Alley, Coast, Park, ShopList, SuperFly } from "./scenes/SideScenes";
 import { FinalChapter } from "./scenes/FinalChapter";
 
 function TitleCard({ episode, title, onDone }: { episode: string; title: string; onDone: () => void }) {
@@ -35,6 +35,7 @@ function Scene({ id }: { id: LocationId }) {
     case "park": return <Park />;
     case "coast": return <Coast />;
     case "square": return <FinalChapter />;
+    case "tower": return <SuperFly />;
   }
 }
 
