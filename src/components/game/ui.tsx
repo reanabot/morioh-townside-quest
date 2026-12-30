@@ -26,9 +26,10 @@ export function PhotoSlot({ src, caption, className = "aspect-square w-full" }: 
 
 export function Speech({ who, children }: { who: CastId; children: ReactNode }) {
   const c = content.cast[who];
+  const hasPortrait = Boolean(c.art);
   return (
-    <div className="kz-rise grid grid-cols-[auto_minmax(0,1fr)] items-start gap-3">
-      <Portrait who={who} />
+    <div className={`kz-rise grid items-start gap-3 ${hasPortrait ? "grid-cols-[auto_minmax(0,1fr)]" : "grid-cols-1"}`}>
+      {hasPortrait && <Portrait who={who} />}
       <div className="panel relative rounded-2xl p-3">
         <div className="font-display text-lg text-pop-purple">{c.name}</div>
         <div className="text-xs italic text-muted-foreground">{c.role}</div>
