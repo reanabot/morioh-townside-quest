@@ -33,7 +33,7 @@ export const content = {
   intro: {
     episode: "MORIOH, 1999 — AN UNUSUAL CASE",
     title: "THE BOYFRIEND INVESTIGATION",
-    text: "A strange Stand phenomenon has scattered fragments of a relationship across Morioh. Josuke recruits Yoyo to help investigate. Yukako has one question: does he actually know Reana, or is he all talk? Rohan is already reaching for Heaven’s Door.",
+    text: "Yohaan, a strange Stand phenomenon has scattered fragments of your relationship across Morioh. Memories, inside jokes, little moments and things you might have forgotten are waiting to be uncovered. Your mission? Piece them all together and prove just how well you know the girl who's made her way into your story. Morioh is counting on you.",
   },
 
   restore: {
