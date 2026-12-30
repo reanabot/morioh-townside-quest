@@ -138,7 +138,7 @@ export const content = {
   shop: {
     intro: "KAME YU DEPARTMENT STORE · MORIOH SHOPPING LIST",
     items: [
-      { name: "One (1) braincell for Yoyo", price: "priceless", note: "Priceless." },
+      { name: "One (1) braincell for Yoyo", price: "", note: "Priceless." },
       { name: "Extra-large blanket", price: "¥2,400", note: "So nobody has to steal it. (He will anyway.)" },
       { name: "Emergency snacks", price: " ¥900", note: "For when Yoyo pisses his gf off." },
       { name: "More sexy clothes for Yoyo", price: "¥600", note: "you still look your best in your birthday suit" },
