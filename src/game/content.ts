@@ -36,9 +36,9 @@ export const content = {
   restore: {
     intro: "OI, YOYO! Crazy Diamond can fix almost anything — but it can’t put a memory back together unless you find the pieces first. Help me restore these clues. And try not to break anything else, alright?",
     puzzles: [
-      { id: "frame", object: "Cracked photo frame", emoji: "🖼️", title: "The First Date: Din Tai Fung", photo: "", message: "The first date clue leads back to Din Tai Fung. A small detail that became part of the story." },
-      { id: "ticket", object: "Torn ticket stub", emoji: "🎟️", title: "A Morioh Detour", photo: "", message: "A recovered clue from the investigation. Add the real memory or photo here when you are ready." },
-      { id: "mug", object: "Shattered mug", emoji: "☕", title: "The Little Things", photo: "", message: "Not every important memory is a big event. Add one of your ordinary favourite moments here." },
+      { id: "frame", object: "Cracked photo frame", emoji: "🖼️", title: "First Date", photo: "", message: "Din Tai Fung. The first date, the beginning of the story, and a memory worth keeping." },
+      { id: "ticket", object: "Photograph", emoji: "📸", title: "My Fav Pic of You", photo: "", message: "The photo that makes her stop scrolling every single time. This one belongs here." },
+      { id: "mug", object: "Date-night keepsake", emoji: "💌", title: "DTF Night", photo: "", message: "A night out, a favourite memory, and one more little piece of your story restored." },
     ],
     finalMemory: { title: "The Memory That Stayed", photo: "", message: "Some memories are stronger than any Stand. Add your favourite photo and the story behind it here." },
   },
@@ -46,11 +46,11 @@ export const content = {
   exam: {
     intro: "SO YOU CLAIM TO KNOW EVERYTHING ABOUT HER? THEN PROVE IT. I will ask the questions. You will answer. And if you lie to me, you will regret it.",
     questions: [
-      { q: "Where did your first date take place?", options: ["Din Tai Fung", "The cinema", "A park", "A café"], answer: 0, right: "Hmph. Correct. At least you remember the beginning.", wrong: "WRONG! YOU FORGOT THE FIRST DATE?!" },
-      { q: "Which series is the entire town of Morioh from?", options: ["JoJo’s Bizarre Adventure", "One Piece", "Naruto", "Bleach"], answer: 0, right: "Obviously. You are standing inside the evidence.", wrong: "YOU’RE IN MORIOH. HOW DID YOU GET THAT WRONG?!" },
-      { q: "Which Stand belongs to Rohan Kishibe?", options: ["Heaven’s Door", "Crazy Diamond", "The Hand", "Harvest"], answer: 0, right: "Correct. Rohan is already writing that down.", wrong: "Rohan is judging you from across the street." },
-      { q: "What kind of games is Yoyo known to be interested in?", options: ["Western Roblox games", "Only chess", "Farming simulators exclusively", "He refuses to play games"], answer: 0, right: "Correct. A surprisingly specific interest.", wrong: "Wrong. You need to pay attention to the subject." },
-      { q: "What is Josuke’s Stand called?", options: ["Crazy Diamond", "Star Platinum", "Heaven’s Door", "Echoes"], answer: 0, right: "Correct! Now let’s see if you can keep that streak.", wrong: "Josuke is NOT fixing that answer for you." },
+      { q: "Where did you two go on your first date?", options: ["Din Tai Fung", "A cinema", "A park", "A café"], answer: 0, right: "Hmph. Din Tai Fung. You remembered where it all started.", wrong: "YOU FORGOT THE FIRST DATE?! I am telling Reana." },
+      { q: "What is one skill Yoyo is still expected to master?", options: ["Using chopsticks properly", "Parallel parking", "Making perfect pancakes", "Winning at chess"], answer: 0, right: "FINALLY. Perhaps one day he will defeat the chopsticks.", wrong: "The chopsticks remain undefeated. Disappointing." },
+      { q: "Which game has Yoyo talked about playing on Roblox?", options: ["Bridger", "Adopt Me", "Brookhaven", "Dress to Impress"], answer: 0, right: "Correct. You have been paying attention.", wrong: "Rohan is writing down that you need to listen more carefully." },
+      { q: "Which of these is part of Yoyo's anime and manga interests?", options: ["Bleach", "Pokémon only", "Sailor Moon only", "None of the above"], answer: 0, right: "Bleach! One point. Yukako is keeping score.", wrong: "Wrong. That is literally on the list." },
+      { q: "On what date did you two become official?", options: ["9 November", "1 January", "14 February", "25 December"], answer: 0, right: "9 November. A date worth remembering.", wrong: "YOU FORGOT THE DAY?! Reana is going to hear about this." },
     ],
     ratings: [
       { min: 5, title: "S-RANK: MORIOH’S MOST TRUSTWORTHY", text: "Yukako lowers her guard. For now. Yoyo has passed the investigation." },
@@ -72,17 +72,17 @@ export const content = {
   /** One surprise per Korobi on the map (12 of them, in order). */
   sprites: [
     { type: "Compliment", text: "Your laugh is my favourite sound in this whole town.", photo: "" },
-    { type: "Love note", text: "I'd pick you in every version of this game.", photo: "" },
-    { type: "Inside joke", text: "(Add an inside joke here.)", photo: "" },
-    { type: "Favourite memory", text: "(Add a favourite memory here.)", photo: "" },
-    { type: "Future date idea", text: "Sunrise, chai, and absolutely no phones.", photo: "" },
-    { type: "Photograph", text: "(Add a photo of us here.)", photo: "" },
+    { type: "Compliment", text: "I'd pick you in every version of this game.", photo: "" },
+    { type: "Compliment", text: "You make even an ordinary day feel like something worth remembering.", photo: "" },
+    { type: "Compliment", text: "I love how patient, respectful and reassuring you are.", photo: "" },
+    { type: "Compliment", text: "You make long distance feel a little less far.", photo: "" },
+    { type: "Compliment", text: "Your light-brown eyes and that smile? Unfair combination.", photo: "" },
     { type: "Compliment", text: "You make ordinary days feel like a season finale.", photo: "" },
-    { type: "Love note", text: "Thank you for being patient with me.", photo: "" },
-    { type: "Future date idea", text: "A day trip to somewhere neither of us can pronounce.", photo: "" },
-    { type: "Inside joke", text: "(Add another inside joke here.)", photo: "" },
-    { type: "Favourite memory", text: "(Add another favourite memory here.)", photo: "" },
-    { type: "Compliment", text: "You're the best thing I found this year.", photo: "" },
+    { type: "Compliment", text: "Thank you for listening and making me feel understood.", photo: "" },
+    { type: "Compliment", text: "I admire how hard you work, even when nobody's watching.", photo: "" },
+    { type: "Compliment", text: "You make me laugh even when I'm determined not to.", photo: "" },
+    { type: "Compliment", text: "You inspire me to keep growing and becoming better.", photo: "" },
+    { type: "Compliment", text: "You're my person. I'd choose you again.", photo: "" },
   ],
   spriteReward: { title: "HARVEST’S BIG FIND!", text: "Every Harvest unit has returned with a clue. Shigechi is thrilled. Josuke has no idea how many snacks this is going to cost.", photo: "" },
   cutscene: [
