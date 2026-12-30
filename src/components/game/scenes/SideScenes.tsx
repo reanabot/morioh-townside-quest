@@ -70,8 +70,8 @@ export function Park() {
   return (
     <>
       <div className="panel p-4 text-center">
-        <p className="font-bold">Cherry blossom drifts over the river path. Who will you bump into?</p>
-        <button className="btn-pop mt-2 bg-pop-pink text-xl" onClick={wander}>Wander the park</button>
+        <p className="font-bold">Angelo Rock stands beside Jozenji Road, looking far stranger than the locals seem to find it. Who will you bump into?</p>
+        <button className="btn-pop mt-2 bg-pop-pink text-xl" onClick={wander}>Look around Angelo Rock</button>
         <p className="mt-2 text-xs font-bold">Strangers met: {seen.length} / {encounters.length}</p>
       </div>
       {e && <div key={cur} className="panel kz-pop rounded-2xl p-4"><div className="font-display text-xl text-pop-purple">{e.who}</div><p className="text-lg font-bold">“{e.line}”</p></div>}
