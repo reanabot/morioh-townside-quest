@@ -36,7 +36,7 @@ export const content = {
   restore: {
     intro: "OI, YOYO! Crazy Diamond can fix almost anything — but it can’t put a memory back together unless you find the pieces first. Help me restore these clues. And try not to break anything else, alright?",
     puzzles: [
-      { id: "frame", object: "Cracked photo frame", emoji: "🖼️", title: "First Date", photo: "", message: "Din Tai Fung. The first date, the beginning of the story, and a memory worth keeping." },
+      { id: "frame", object: "Cracked photo frame", emoji: "🖼️", title: "First Date: Bugis (Solace)", photo: "", message: "Bugis — Solace. The actual first date, the beginning of the story, and a memory worth keeping." },
       { id: "ticket", object: "Photograph", emoji: "📸", title: "My Fav Pic of You", photo: "", message: "The photo that makes her stop scrolling every single time. This one belongs here." },
       { id: "mug", object: "Date-night keepsake", emoji: "💌", title: "DTF Night", photo: "", message: "A night out, a favourite memory, and one more little piece of your story restored." },
     ],
@@ -46,7 +46,7 @@ export const content = {
   exam: {
     intro: "SO YOU CLAIM TO KNOW EVERYTHING ABOUT HER? THEN PROVE IT. I will ask the questions. You will answer. And if you lie to me, you will regret it.",
     questions: [
-      { q: "Where did you two go on your first date?", options: ["Din Tai Fung", "A cinema", "A park", "A café"], answer: 0, right: "Hmph. Din Tai Fung. You remembered where it all started.", wrong: "YOU FORGOT THE FIRST DATE?! I am telling Reana." },
+      { q: "Where did you two go on your first date?", options: ["Din Tai Fung", "A cinema", "Your house", "Bugis (Solace)"], answer: 3, right: "Bugis. Solace. Finally, someone who remembers the actual first date.", wrong: "WRONG! How did you forget where it all started?!" },
       { q: "What is one skill Yoyo is still expected to master?", options: ["Using chopsticks properly", "Parallel parking", "Making perfect pancakes", "Winning at chess"], answer: 0, right: "FINALLY. Perhaps one day he will defeat the chopsticks.", wrong: "The chopsticks remain undefeated. Disappointing." },
       { q: "Which game has Yoyo talked about playing on Roblox?", options: ["Bridger", "Adopt Me", "Brookhaven", "Dress to Impress"], answer: 0, right: "Correct. You have been paying attention.", wrong: "Rohan is writing down that you need to listen more carefully." },
       { q: "Which of these is part of Yoyo's anime and manga interests?", options: ["Bleach", "Pokémon only", "Sailor Moon only", "None of the above"], answer: 0, right: "Bleach! One point. Yukako is keeping score.", wrong: "Wrong. That is literally on the list." },
