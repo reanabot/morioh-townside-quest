@@ -64,12 +64,12 @@ export function CharacterLayer({ onTalk }: { onTalk: (line: string) => void }) {
   );
 }
 
-/** Layer 5: collectible Korobi hiding around town. */
+/** Layer 5: collectible Harvest hiding around town. */
 export function CollectibleLayer({ save, onCollect }: { save: Save; onCollect: (i: number) => void }) {
   return (
     <svg viewBox={VB} className={layer}>
       {SPRITE_SPOTS.map(([x, y], i) => save.sprites.includes(i) ? null : (
-        <g key={i} transform={`translate(${x} ${y})`} className="kz-sprite pointer-events-auto" role="button" aria-label={`Korobi ${i + 1}`} onClick={() => onCollect(i)}>
+        <g key={i} transform={`translate(${x} ${y})`} className="kz-sprite pointer-events-auto" role="button" aria-label={`Harvest ${i + 1}`} onClick={() => onCollect(i)}>
           <circle r="16" fill="transparent" />
           <g className="body" style={{ animationDelay: `${i * 0.17}s` }}>
             <path d="M0,-9 q-5,-7 -1,-10 q3,3 1,10 M0,-9 q6,-5 9,-2 q-4,4 -9,2" className="fill-pop-green stroke-ink" strokeWidth="1" />
