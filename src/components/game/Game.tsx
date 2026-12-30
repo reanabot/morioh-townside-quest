@@ -6,7 +6,7 @@ import { LOCATIONS, SPRITE_SPOTS, type Location, type LocationId } from "@/game/
 import { sfx } from "@/game/sound";
 import { Hud } from "./Hud";
 import { MapView, type MapHandle } from "./MapView";
-import { AmbientLayer, CharacterLayer, CollectibleLayer, HotspotLayer, LandmarkMotionLayer, PolaroidLayer, SceneryLayer } from "./MapLayers";
+import { AmbientLayer, CharacterLayer, CollectibleLayer, HotspotLayer, PolaroidLayer, SceneryLayer } from "./MapLayers";
 import { PhotoSlot, SceneShell, Speech } from "./ui";
 import { RestoreGame } from "./scenes/RestoreGame";
 import { ExamGame } from "./scenes/ExamGame";
@@ -79,7 +79,6 @@ function GameInner() {
     <main className="fixed inset-0 overflow-hidden bg-ink">
       <MapView ref={map}>
         <SceneryLayer />
-        <LandmarkMotionLayer />
         <AmbientLayer />
         <PolaroidLayer />
         <CharacterLayer onTalk={(line) => { sfx.click(); setBubble(`💬 “${line}”`); }} />
