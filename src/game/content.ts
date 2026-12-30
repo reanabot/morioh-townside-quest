@@ -95,7 +95,7 @@ export const content = {
         title: "IMPORTANT PLOT POINTS",
         narration: "Every great manga has scenes that change everything. These moments have been carefully preserved in the archive.",
         panels: [
-          { label: "THE FIRST DATE", reveal: "Din Tai Fung. A little nervousness, a lot of smiling, and the beginning of a memory that clearly stuck." },
+          { label: "THE FIRST DATE", reveal: "Bugis — Solace. A little nervousness, a lot of smiling, and the beginning of a memory that clearly stuck." },
           { label: "THE DANDIYA SURPRISE", reveal: "She showed up unexpectedly, and his happiness said more than any dialogue could. A scene worth a full double-page spread." },
           { label: "NOVEMBER 9", reveal: "He asked her to be his girlfriend. An important date, now permanently inked into the timeline." },
         ],
