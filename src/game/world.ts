@@ -52,7 +52,7 @@ export const POLAROIDS: { id: string; name: string; x: number; y: number; rotate
   { id: "rohan", name: "ROHAN", x: 600, y: 128, rotate: 5, image: "https://ogre.natalie.mu/media/news/comic/2016/0219/jojo_visual03.jpg?imwidth=750" },
   { id: "shigechi", name: "SHIGECHI", x: 282, y: 440, rotate: -5, image: "https://static.jojowiki.com/images/1/14/latest/20191015215914/Shigechi_KeyArt.png" },
   { id: "koichi", name: "KOICHI", x: 640, y: 710, rotate: 7, image: "https://ogre.natalie.mu/media/news/comic/2016/0219/jojo_visual010.jpg?imdensity=1&impolicy=lt&imwidth=1200" },
-  { id: "reimi", name: "REIMI", x: 312, y: 790, rotate: -6, image: "https://huiji-thumb.huijistatic.com/jojo/uploads/thumb/b/b8/Reimi_AV.webp/573px-Reimi_AV.webp.png" },
+  { id: "reimi", name: "REIMI", x: 312, y: 790, rotate: -6, image: "https://jojowiki.com/Special:FilePath/SugimotoReimi_KeyArt.png" },
   { id: "jotaro", name: "JOTARO", x: 835, y: 770, rotate: 5, image: "https://ogre.natalie.mu/media/news/comic/2016/0219/jojo_visual04.jpg?imdensity=1&impolicy=hq&imwidth=1460" },
   { id: "okuyasu", name: "OKUYASU", x: 540, y: 525, rotate: -4, image: "https://static.jojowiki.com/images/thumb/8/80/latest/20210907213301/Okuyasu_Nijimura_Infobox_Anime.png/400px-Okuyasu_Nijimura_Infobox_Anime.png" },
 ];
