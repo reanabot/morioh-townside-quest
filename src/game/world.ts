@@ -4,14 +4,14 @@ export type LocationId = "mender" | "school" | "studio" | "store" | "park" | "al
 export type Location = { id: LocationId; name: string; district: string; x: number; y: number; r: number; episode: string; title: string; icon: string };
 
 export const LOCATIONS: Location[] = [
-  { id: "mender", name: "Ren's House", district: "Residential District", x: 690, y: 212, r: 52, episode: "Episode 2", title: "Second Chance Mends Everything", icon: "🔧" },
-  { id: "school", name: "Kazenami High", district: "School District", x: 165, y: 100, r: 82, episode: "Episode 3", title: "The Boyfriend Examination", icon: "🎀" },
-  { id: "studio", name: "Sumida Studio", district: "Hillside Neighbourhood", x: 540, y: 110, r: 62, episode: "Episode 4", title: "The Boyfriend Manuscript", icon: "🖋️" },
-  { id: "store", name: "Tsuru-ya Department Store", district: "Commercial District", x: 190, y: 490, r: 88, episode: "Side Story", title: "The Shopping List", icon: "🛍️" },
-  { id: "park", name: "Riverside Park", district: "Riverside", x: 580, y: 690, r: 68, episode: "Side Story", title: "Strangers by the River", icon: "🌸" },
-  { id: "alley", name: "Lantern Alley", district: "Old Town", x: 255, y: 735, r: 44, episode: "Side Story", title: "Don't Look Behind You", icon: "🏮" },
-  { id: "coast", name: "Lighthouse Point", district: "Coastal Neighbourhood", x: 935, y: 855, r: 50, episode: "Side Story", title: "A Message in a Bottle", icon: "🌊" },
-  { id: "square", name: "Clock Tower Square", district: "Central Town Square", x: 500, y: 478, r: 74, episode: "Final Episode", title: "The New Year's Chapter", icon: "🎆" },
+  { id: "mender", name: "Josuke’s House", district: "Residential District", x: 690, y: 212, r: 52, episode: "EPISODE 2", title: "Crazy Diamond Repairs the Clues", icon: "💎" },
+  { id: "school", name: "Budogaoka High", district: "School District", x: 165, y: 100, r: 82, episode: "EPISODE 3", title: "Yukako’s Test of Love", icon: "💗" },
+  { id: "studio", name: "Rohan’s House", district: "Hillside Neighbourhood", x: 540, y: 110, r: 62, episode: "EPISODE 4", title: "Heaven’s Door: The Yoyo Files", icon: "📖" },
+  { id: "store", name: "Kame Yu Department Store", district: "Commercial District", x: 190, y: 490, r: 88, episode: "MORIOH SIDE CASE", title: "A Very Bizarre Shopping Trip", icon: "🛍️" },
+  { id: "park", name: "Morioh Riverside", district: "Riverside", x: 580, y: 690, r: 68, episode: "MORIOH SIDE CASE", title: "A Quiet Day? Not Likely.", icon: "🌸" },
+  { id: "alley", name: "Harvest Alley", district: "Old Town", x: 255, y: 735, r: 44, episode: "MORIOH SIDE CASE", title: "Shigechi’s Missing Harvest", icon: "🐞" },
+  { id: "coast", name: "Morioh Coast", district: "Coastal Neighbourhood", x: 935, y: 855, r: 50, episode: "MORIOH SIDE CASE", title: "A Message from the Sea", icon: "🌊" },
+  { id: "square", name: "Morioh Central Square", district: "Central Town Square", x: 500, y: 478, r: 74, episode: "FINAL EPISODE", title: "A New Year in Morioh", icon: "🎆" },
 ];
 
 export const SPRITE_SPOTS: [number, number][] = [
