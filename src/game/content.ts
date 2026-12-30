@@ -50,7 +50,7 @@ export const content = {
       { q: "What is one skill Yoyo is still expected to master?", options: ["Using chopsticks properly", "Being a better cook than Reana", "Staying awake late at night", "Double chin"], answer: 0, right: "FINALLY. Perhaps one day he will defeat the chopsticks.", wrong: "The chopsticks remain undefeated. Disappointing." },
       { q: "Which game has Reana learnt to play for Yoyo on Roblox?", options: ["Bridger Western", "Those Who Remain", "DIY SOAP Game", "Dress to Impress"], answer: 0, right: "Correct. You have been paying attention.", wrong: "Rohan is writing down that you need to listen more carefully." },
       { q: "Which is Reana's favourite thing to watch?", options: ["JJBA", "Modern Family", "Brooklyn Nine-Nine", "Bunny Girl Senpai"], answer: 1, right: "Modern Family! You know Reana well.", wrong: "Wrong. Reana is judging your TV taste now." },
-      { q: "On what date did you two become official?", options: ["9 November", "1 January", "14 February", "25 December"], answer: 0, right: "9 November. A date worth remembering.", wrong: "YOU FORGOT THE DAY?! Reana is going to hear about this." },
+      { q: "Whens the Goats Birfday?", options: ["9 November", "17 May", "4 June", "23 October"], answer: 1, right: "17 May. The Goat’s birthday. Obviously.", wrong: "YOU FORGOT THE GOAT’S BIRTHDAY?! Unacceptable." },
     ],
     ratings: [
       { min: 5, title: "S-RANK: MORIOH’S MOST TRUSTWORTHY", text: "Yukako lowers her guard. For now. Yoyo has passed the investigation." },
