@@ -7,15 +7,10 @@ import { Speech } from "../ui";
 
 /** Yukako's long black hair lashes across the screen, then spiderweb cracks appear. */
 function RibbonWhip() {
-  const locks = [
-    "M-80 105 C120 45 220 150 390 105 S700 45 1080 115",
-    "M-80 165 C130 105 260 210 430 165 S760 105 1080 175",
-    "M-80 225 C150 165 280 270 470 225 S790 165 1080 235",
-    "M-80 285 C130 225 300 330 500 285 S810 225 1080 295",
-    "M-80 345 C150 285 330 390 540 345 S830 285 1080 355",
-    "M-80 405 C160 345 350 450 580 405 S850 345 1080 415",
-    "M-80 465 C180 405 380 510 620 465 S870 405 1080 475",
-    "M-80 525 C180 465 410 570 660 525 S900 465 1080 535",
+  const hairLock = "M-180 150 C40 85 170 92 330 142 C520 202 720 105 1180 58 L1180 278 C760 322 585 385 350 282 C170 202 35 238 -180 315 Z";
+  const hairShine = [
+    "M-120 176 C90 122 195 135 340 177 C540 235 730 151 1110 105",
+    "M-100 224 C95 178 210 190 355 231 C545 285 735 205 1110 160",
   ];
   const cracks = [
     "M500 300 L460 245 L430 190 L390 160 L370 105",
@@ -58,9 +53,16 @@ function RibbonWhip() {
       `}</style>
       <div className="yukako-flash absolute inset-0 bg-white" />
       <svg viewBox="0 0 1000 600" preserveAspectRatio="none" className="absolute inset-0 h-full w-full">
-        <g className="yukako-hair" fill="none" stroke="#08070b" strokeLinecap="round" strokeLinejoin="round">
-          {locks.map((d, i) => <path key={i} d={d} strokeWidth={i < 2 ? 34 : 19} style={{ filter: "drop-shadow(3px 4px 0 rgba(255,255,255,.2))", opacity: 0.98 }} />)}
-          {locks.slice(0, 4).map((d, i) => <path key={`shine-${i}`} d={d} stroke="#29252d" strokeWidth="3" opacity=".8" />)}
+        <defs>
+          <linearGradient id="yukako-hair-gradient" x1="0" y1="0" x2="0.15" y2="1">
+            <stop offset="0%" stopColor="#29252d" />
+            <stop offset="42%" stopColor="#08070b" />
+            <stop offset="100%" stopColor="#020204" />
+          </linearGradient>
+        </defs>
+        <g className="yukako-hair" style={{ filter: "drop-shadow(4px 8px 0 rgba(0,0,0,.35))" }}>
+          <path d={hairLock} fill="url(#yukako-hair-gradient)" />
+          {hairShine.map((d, i) => <path key={i} d={d} fill="none" stroke="#514b58" strokeWidth={i === 0 ? 5 : 2.5} strokeLinecap="round" opacity={i === 0 ? 0.65 : 0.35} />)}
         </g>
         <g className="yukako-cracks" fill="none" stroke="#fff" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" strokeDasharray="900" filter="drop-shadow(2px 2px 0 #09070c)">
           {cracks.map((d, i) => <path key={i} d={d} />)}
