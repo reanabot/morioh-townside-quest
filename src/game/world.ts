@@ -9,7 +9,7 @@ export const LOCATIONS: Location[] = [
   { id: "studio", name: "Rohan’s House", district: "Hillside Neighbourhood", x: 540, y: 110, r: 62, episode: "EPISODE 4", title: "Heaven’s Door: The Yoyo Files", icon: "📖" },
   { id: "store", name: "Kame Yu Department Store", district: "Commercial District", x: 190, y: 490, r: 88, episode: "MORIOH SIDE CASE", title: "A Very Bizarre Shopping Trip", icon: "🛍️" },
   { id: "park", name: "Morioh Riverside", district: "Riverside", x: 580, y: 690, r: 68, episode: "MORIOH SIDE CASE", title: "A Quiet Day? Not Likely.", icon: "🌸" },
-  { id: "alley", name: "Harvest Alley", district: "Old Town", x: 255, y: 735, r: 44, episode: "MORIOH SIDE CASE", title: "Shigechi’s Missing Harvest", icon: "🐞" },
+  { id: "alley", name: "Ghost Girl’s Alley", district: "Old Town", x: 255, y: 735, r: 44, episode: "DIAMOND IS UNBREAKABLE · EPISODE 17", title: "Reimi Sugimoto’s Warning", icon: "👻" },
   { id: "coast", name: "Morioh Coast", district: "Coastal Neighbourhood", x: 935, y: 855, r: 50, episode: "MORIOH SIDE CASE", title: "A Message from the Sea", icon: "🌊" },
   { id: "square", name: "Morioh Central Square", district: "Central Town Square", x: 500, y: 478, r: 74, episode: "FINAL EPISODE", title: "A New Year in Morioh", icon: "🎆" },
 ];
