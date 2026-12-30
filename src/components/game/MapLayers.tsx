@@ -105,10 +105,18 @@ export function CharacterLayer({ onTalk }: { onTalk: (line: string) => void }) {
         <g key={i} className="pointer-events-auto cursor-pointer" role="button" aria-label="Talk to a passer-by" onClick={() => onTalk(content.walkerLines[i % content.walkerLines.length] ?? "…")}>
           <animateMotion dur={`${w.dur}s`} repeatCount="indefinite" rotate="auto" path={w.path} />
           <circle r="12" fill="transparent" />
-          <ellipse cx="1" cy="1.5" rx="5" ry="8" className="fill-ink" opacity="0.25" />
-          <g className="kz-feet"><rect x="-1" y="-5.5" width="4" height="3" rx="1.5" className="fill-ink" /><rect x="-3" y="2.5" width="4" height="3" rx="1.5" className="fill-ink" /></g>
-          <ellipse rx="4.2" ry="7" className={`${w.coat} stroke-ink`} strokeWidth="1.2" />
-          <circle r="3.8" className={`${w.hair} stroke-ink`} strokeWidth="1.2" />
+          <ellipse cx="0" cy="9" rx="7" ry="3" className="fill-ink" opacity="0.2" />
+          <g className="kz-person-legs" fill="none" stroke="#211b2b" strokeWidth="2.4" strokeLinecap="round">
+            <path d="M-2 3 L-4 10" className="kz-leg-a" />
+            <path d="M2 3 L5 10" className="kz-leg-b" />
+          </g>
+          <path d="M-4 -3 Q-6 -1 -5 5 L5 5 Q6 -1 4 -3 L2 -5 H-2 Z" className={`${w.coat} stroke-ink`} strokeWidth="1.3" />
+          <g className="kz-person-arms" fill="none" stroke="#211b2b" strokeWidth="2" strokeLinecap="round">
+            <path d="M-4 -2 L-7 3" className="kz-arm-a" />
+            <path d="M4 -2 L7 3" className="kz-arm-b" />
+          </g>
+          <path d="M-4 -8 Q-4 -13 0 -13 Q5 -13 5 -8 L4 -3 Q0 0 -4 -3 Z" fill="#f1c6a6" stroke="#211b2b" strokeWidth="1.2" />
+          <path d="M-5 -8 Q-6 -15 1 -15 Q7 -14 5 -7 L2 -9 L-2 -8 L-4 -5 Z" className={`${w.hair} stroke-ink`} strokeWidth="1.2" />
         </g>
       ))}
       <g opacity="0.9"><animateMotion dur="34s" repeatCount="indefinite" rotate="auto" path="M-40,960 Q300,880 520,950 T1040,900" /><path d="M-8,0 Q-4,-6 0,0 Q4,-6 8,0" className="fill-none stroke-paper" strokeWidth="2.4" strokeLinecap="round" /></g>
