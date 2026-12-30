@@ -28,7 +28,7 @@ export function ShopList() {
   );
 }
 
-/** Lantern Alley: a hidden message, a secret photo and one thing you were told not to do. */
+/** Ghost Girl’s Alley: Reimi’s warning, a hidden message and a choice you should not make. */
 export function Alley() {
   const { alley } = content;
   const [pos, setPos] = useState({ x: 60, y: 60 });
@@ -36,7 +36,7 @@ export function Alley() {
   const [boo, setBoo] = useState(false);
   return (
     <>
-      <Speech who="ghost">{boo ? alley.surprise : alley.intro}</Speech>
+      <Speech who="reimi">{boo ? alley.surprise : alley.intro}</Speech>
       <div className="relative h-56 touch-none overflow-hidden border-[3px] border-paper bg-ink" data-testid="alley-wall"
         onPointerMove={(e) => { const r = e.currentTarget.getBoundingClientRect(); setPos({ x: e.clientX - r.left, y: e.clientY - r.top }); }}>
         <p className="absolute inset-0 flex items-center justify-center p-6 text-center font-hand text-3xl text-pop-yellow" style={{ maskImage: `radial-gradient(circle 85px at ${pos.x}px ${pos.y}px, black 35%, transparent 100%)` }}>{alley.hiddenMessage}</p>
