@@ -301,6 +301,13 @@ body {
 .p4-port path { animation:p4-port-ripple 2.8s ease-in-out infinite; }
 .p4-beacon { animation:p4-beacon-flash 2.6s steps(1,end) infinite; }
 
+
+@keyframes p4-walk-a { 0%,100%{transform:rotate(22deg)} 50%{transform:rotate(-22deg)} }
+@keyframes p4-walk-b { 0%,100%{transform:rotate(-22deg)} 50%{transform:rotate(22deg)} }
+.kz-person-legs path, .kz-person-arms path { transform-box:fill-box; transform-origin:top center; }
+.kz-leg-a, .kz-arm-b { animation:p4-walk-a .42s ease-in-out infinite; }
+.kz-leg-b, .kz-arm-a { animation:p4-walk-b .42s ease-in-out infinite; }
+
 @media (prefers-reduced-motion: reduce) {
-  .kz-cloud, .kz-wave, .kz-lamp, .kz-feet { animation: none; }
+  .kz-cloud, .kz-wave, .kz-lamp, .kz-feet, .p4-flag, .p4-pages, .p4-awning, .p4-rock .p4-aura, .p4-wisp, .p4-glow, .p4-port path, .p4-beacon, .kz-leg-a, .kz-leg-b, .kz-arm-a, .kz-arm-b { animation: none; }
 }
