@@ -101,8 +101,9 @@ export function Coast() {
 
 
 
-/** Super Fly: the canon transmission-tower location from Diamond is Unbreakable. */
+/** Super Fly: a strange broadcast turns the transmission tower into a little soundtrack memory. */
 export function SuperFly() {
+  const [playing, setPlaying] = useState(false);
   return (
     <div className="space-y-3">
       <div className="panel overflow-hidden bg-pop-purple p-4 text-center text-paper">
@@ -118,8 +119,36 @@ export function SuperFly() {
         </svg>
       </div>
       <div className="panel p-4">
-        <p className="font-bold">An abandoned transmission tower stands on the outskirts of Morioh. It isn't quite abandoned: Toyohiro Kanedaichi lives inside, bound to the strange Stand known as Super Fly.</p>
-        <p className="mt-2 text-sm">In Part 4, the tower itself is the Stand's territory. This stop is a canon-location visit; the relationship mystery you're solving remains your own story.</p>
+        <p className="font-bold">Toyohiro Kanedaichi still lives inside this strange transmission tower, which is itself the Stand Super Fly. But something unusual has happened: the tower has picked up a familiar song and started broadcasting it across Morioh.</p>
+        <p className="mt-2 text-sm">The signal keeps returning to one track. Maybe Super Fly has decided this one's staying in the airwaves.</p>
+      </div>
+      <div className="panel space-y-3 p-4 text-center">
+        <p className="font-display text-xs tracking-[0.2em] text-pop-purple">A RECORD CAUGHT IN THE SIGNAL</p>
+        <div className="mx-auto flex h-44 w-44 items-center justify-center rounded-full border-[5px] border-ink bg-[repeating-radial-gradient(circle,#17131f_0px,#17131f_3px,#393044_4px,#17131f_6px)] shadow-xl">
+          <div className={`flex h-16 w-16 items-center justify-center rounded-full border-2 border-ink bg-pop-yellow text-center text-[9px] font-black leading-tight text-ink ${playing ? "animate-spin" : ""}`} style={playing ? { animationDuration: "3s" } : undefined}>
+            Y + Y<br />OUR SONG
+          </div>
+        </div>
+        <h3 className="font-display text-2xl text-ink">Unplanned</h3>
+        <p className="text-sm font-bold text-ink/70">Clara La San · the song on our frequency</p>
+        {!playing ? (
+          <button className="btn-pop bg-pop-yellow text-xl" onClick={() => setPlaying(true)}>▶ Play our song</button>
+        ) : (
+          <button className="btn-pop bg-paper text-lg" onClick={() => setPlaying(false)}>■ Stop the record</button>
+        )}
+        {playing && (
+          <div className="overflow-hidden rounded-lg border-2 border-ink bg-ink">
+            <iframe
+              title="Unplanned by Clara La San — official audio"
+              src="https://www.youtube-nocookie.com/embed/dOVPqP9tR4Q?autoplay=1&rel=0"
+              className="aspect-video w-full"
+              allow="autoplay; encrypted-media; picture-in-picture"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+            />
+          </div>
+        )}
+        <p className="text-xs text-ink/60">Tap play to tune into the official audio.</p>
       </div>
     </div>
   );
