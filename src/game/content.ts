@@ -196,9 +196,15 @@ export const content = {
     title: "A NEW YEAR, A NEW STAND",
     year2026: {
       photos: [{ photo: photo6.url, focus: "50% 75%", caption: "Favourite photo #1" }, { photo: photo7.url, focus: "50% 60%", caption: "Favourite photo #2" }, { photo: photo8.url, focus: "50% 70%", caption: "Favourite photo #3" }],
-      memories: ["(Add a favourite memory of 2026.)", "(Add another.)"],
-      funny: ["(Add the funniest thing that happened.)"],
-      highlights: ["(Add a relationship highlight.)", "(Add another.)"],
+      memories: [
+        "When I surprised you at Dandiya night, and the night you made me the luckiest girl in the world by asking me to be your girlfriend.",
+        "DTF night obvi ;)",
+      ],
+      funny: ["When we called Varun for the first time and I acted a bit younger than what I actually was."],
+      highlights: [
+        "All the fights we’ve had, and the way you deal with them in such a respectful manner.",
+        "All our deep talks that helped us understand each other on the level we do today.",
+      ],
     },
     love: {
       compliments: ["You are kinder than you think you are.", "You make me feel safe."],
