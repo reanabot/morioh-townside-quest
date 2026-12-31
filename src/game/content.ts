@@ -294,10 +294,10 @@ export const content = {
     },
 
     year2027: {
-      dates: ["A proper fancy dinner", "A picnic we actually plan"],
-      places: ["Somewhere with a beach", "(Add a place you want to visit.)"],
-      activities: ["Learn to cook one thing well", "Finish a whole series together"],
-      lookingForward: ["More ordinary Tuesdays with you.", "(Add something you're looking forward to.)"],
+      dates: ["A proper fancy dinner of my choice ofc", "A movie night pleaseeeeeee — Spider-Man, I already dibs"],
+      places: ["All the places in the world we want to travel together"],
+      activities: ["Teach you how to cook", "You teach me how to play guitar"],
+      lookingForward: ["More years and my life with you in it"],
     },
     letter: {
       greeting: "Dear Yoyo,",
