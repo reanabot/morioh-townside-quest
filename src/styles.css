@@ -285,3 +285,27 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .kz-cloud, .kz-wave, .kz-lamp, .kz-feet { animation: none; }
 }
+
+
+@keyframes music-note-float {
+  0% { transform: translate3d(0, 12px, 0) rotate(-12deg) scale(0.75); opacity: 0; }
+  18% { opacity: 1; }
+  75% { opacity: 0.9; }
+  100% { transform: translate3d(12px, -78px, 0) rotate(18deg) scale(1.15); opacity: 0; }
+}
+.music-note {
+  position: absolute;
+  color: var(--pop-pink);
+  font-family: Georgia, serif;
+  font-size: 2rem;
+  font-weight: 900;
+  text-shadow: 2px 2px 0 var(--ink), 0 0 8px var(--pop-yellow);
+  animation: music-note-float 2.4s ease-out infinite;
+}
+.music-note-one { left: 5%; bottom: 15%; animation-delay: 0s; }
+.music-note-two { right: 8%; bottom: 8%; color: var(--pop-purple); animation-delay: 0.55s; }
+.music-note-three { left: 22%; top: 5%; color: var(--pop-teal); animation-delay: 1.1s; }
+.music-note-four { right: 18%; top: 18%; animation-delay: 1.65s; }
+@media (prefers-reduced-motion: reduce) {
+  .music-note { animation: none; opacity: 1; }
+}
