@@ -88,7 +88,7 @@ export function ExamGame() {
   const pick = (o: number) => {
     if (!q || picked !== null) return;
     setPicked(o);
-    if (o === q.answer) { setScore((s) => s + 1); sfx.right(); } else sfx.wrong();
+    if (o === q.answer) { setScore((s) => s + 1); sfx.right(); } else { sfx.wrong(); sfx.yukakoWhip(); }
   };
   const next = () => {
     setPicked(null);
