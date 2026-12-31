@@ -300,13 +300,13 @@ export const content = {
       lookingForward: ["More years and my life with you in it"],
     },
     letter: {
-      greeting: "Dear Yoyo,",
+      greeting: "Dear Yohaan,",
       paragraphs: [
-        "If you made it here, you fixed the memories, survived the exam, got drawn into a manga and chased tiny creatures around a town I made up for you. That's very on brand.",
-        "This year was better because you were in it. Thank you for every call, every stupid joke and every time you stayed.",
-        "(Write your real letter here.)",
+        "I hope you liked the little game I made for you and I know it isnt obvious but its based of off part 4 since thats your favourite. Anyways, I am so incredibly lucky to be going into 2027 with you. There is no one else I rather than you, You make me so much better and so so so incredibly happy. I have no idea what i wld do without your support.",
+        "How we were at the start of the year to how we are now was unplanned to say the least (get it, clara la san) anyways I woudlnt have it any other way, our past has shaped the way we look at relationships no doubt, but your helping me break away from that and showing me the most beautiful side of what it is to be in love with someone. This feeling nothing can replace it, no one can replace it. I love you so much. everytime i type it out i feel like im not doing myself justice for the amount of love i feel towards you.",
+        "Im so excited for another year with you and to many more to come, because we will be highschool sweethearts. I dont know about you but u dont really have a choice sorry ur getting married to me. hehe anyways i love you 3000, forever, to the moon and back. My soulmate, my best friend, my support system, my everything. I feel so bad for others because i doubt they wld ever experience a love like we have for each other hehe. I love you Yohaan. Happy neww yearrrrr and cheers to an amazing 2027 with the love of my life.",
       ],
-      closing: "Happy New Year. I'll see you on January 2.",
+      closing: "",
     },
   },
 };
