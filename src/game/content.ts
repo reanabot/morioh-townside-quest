@@ -7,8 +7,20 @@
  *  `photo: ""` or `art: ""`. While it is empty, the game shows a
  *  clearly labelled "add later" frame instead.
  *  `mapImage: ""` uses the built-in town map; put an address to swap it.
+ *
+ *  Each personal photo also has a `focus` ("left% top%"): the part of the
+ *  picture kept in view when the frame crops it. Photos are never stretched.
  * ============================================================
  */
+import photo1 from "@/assets/memory-1-first-date.jpg.asset.json";
+import photo2 from "@/assets/memory-2-favourite-picture.jpg.asset.json";
+import photo3 from "@/assets/memory-3-dtf-night.jpg.asset.json";
+import photo4 from "@/assets/memory-4-stayed.jpg.asset.json";
+import photo5 from "@/assets/memory-5-secret.jpg.asset.json";
+import photo6 from "@/assets/memory-6-favourite-1.jpg.asset.json";
+import photo7 from "@/assets/memory-7-favourite-2.jpg.asset.json";
+import photo8 from "@/assets/memory-8-favourite-3.jpg.asset.json";
+
 export const content = {
   gameTitle: "PROJECT MORIOH",
   subtitle: "A DIAMOND IS UNBREAKABLE SIDE STORY",
@@ -39,11 +51,11 @@ export const content = {
   restore: {
     intro: "OI, YOYO! Crazy Diamond can fix almost anything — but it can’t put a memory back together unless you find the pieces first. Help me restore these clues. And try not to break anything else, alright?",
     puzzles: [
-      { id: "frame", object: "Cracked photo frame", emoji: "🖼️", title: "First Date: Bugis (Solace)", photo: "", message: "Bugis — Solace. The actual first date, the beginning of the story, and a memory worth keeping." },
-      { id: "ticket", object: "Photograph", emoji: "📸", title: "My Fav Pic of You", photo: "", message: "The photo that makes her stop scrolling every single time. This one belongs here." },
-      { id: "mug", object: "Date-night keepsake", emoji: "💌", title: "DTF Night", photo: "", message: "A night out, a favourite memory, and one more little piece of your story restored." },
+      { id: "frame", object: "Cracked photo frame", emoji: "🖼️", title: "First Date: Bugis (Solace)", photo: photo1.url, focus: "55% 50%", message: "Bugis — Solace. The actual first date, the beginning of the story, and a memory worth keeping." },
+      { id: "ticket", object: "Photograph", emoji: "📸", title: "My Fav Pic of You", photo: photo2.url, focus: "50% 40%", message: "The photo that makes her stop scrolling every single time. This one belongs here." },
+      { id: "mug", object: "Date-night keepsake", emoji: "💌", title: "DTF Night", photo: photo3.url, focus: "50% 60%", message: "A night out, a favourite memory, and one more little piece of your story restored." },
     ],
-    finalMemory: { title: "The Memory That Stayed", photo: "", message: "Some memories are stronger than any Stand. Add your favourite photo and the story behind it here." },
+    finalMemory: { title: "The Memory That Stayed", photo: photo4.url, focus: "50% 60%", message: "Some memories are stronger than any Stand. Add your favourite photo and the story behind it here." },
   },
 
   exam: {
@@ -150,7 +162,7 @@ export const content = {
   alley: {
     intro: "Reimi Sugimoto is waiting in Ghost Girl’s Alley. This hidden passage lies between the world of the living and the afterlife. Follow the clues — but when you reach the exit, whatever you do, don’t look back. The spirits will pull you into the afterlife.",
     hiddenMessage: "I love you to the moon and back, more than you know.",
-    secretPhoto: { photo: "", caption: "The photo nobody else gets to see. (Add your secret photo.)" },
+    secretPhoto: { photo: photo5.url, focus: "50% 100%", caption: "The photo nobody else gets to see. (Add your secret photo.)" },
     surprise: "You looked back…! Just kidding. Reimi has one last message for you: she knows how much you mean to her. Even the spirits can tell.",
   },
 
@@ -183,7 +195,7 @@ export const content = {
     episode: "FINAL MORIOH INCIDENT",
     title: "A NEW YEAR, A NEW STAND",
     year2026: {
-      photos: [{ photo: "", caption: "Favourite photo #1" }, { photo: "", caption: "Favourite photo #2" }, { photo: "", caption: "Favourite photo #3" }],
+      photos: [{ photo: photo6.url, focus: "50% 75%", caption: "Favourite photo #1" }, { photo: photo7.url, focus: "50% 60%", caption: "Favourite photo #2" }, { photo: photo8.url, focus: "50% 70%", caption: "Favourite photo #3" }],
       memories: ["(Add a favourite memory of 2026.)", "(Add another.)"],
       funny: ["(Add the funniest thing that happened.)"],
       highlights: ["(Add a relationship highlight.)", "(Add another.)"],

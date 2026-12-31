@@ -49,7 +49,7 @@ export function Alley() {
             <button className="btn-pop w-full bg-paper py-10" style={{ rotate: `${peel * -4}deg` }} onClick={() => { sfx.click(); setPeel(peel + 1); }}>
               A faded poster on the wall<br /><span className="font-body text-xs normal-case">{["It looks loose…", "A corner peels away…", "Something's behind it!"][peel]}</span>
             </button>
-          ) : <div className="kz-pop"><PhotoSlot src={alley.secretPhoto.photo} caption={alley.secretPhoto.caption} /></div>}
+          ) : <div className="kz-pop"><PhotoSlot src={alley.secretPhoto.photo} focus={alley.secretPhoto.focus} caption={alley.secretPhoto.caption} /></div>}
         </div>
         <div className="flex items-center justify-center">
           {boo && <div className="kz-flash pointer-events-none fixed inset-0 z-50 bg-paper" />}

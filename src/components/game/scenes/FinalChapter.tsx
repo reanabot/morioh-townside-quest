@@ -26,7 +26,7 @@ export function FinalChapter() {
       <div key={step} className="kz-rise space-y-4">
         <h2 className="text-center font-hand text-5xl text-pop-yellow">{tabs[step]}</h2>
         {step === 0 && (<>
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">{f.year2026.photos.map((p, i) => <PhotoSlot key={i} src={p.photo} caption={p.caption} />)}</div>
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">{f.year2026.photos.map((p, i) => <PhotoSlot key={i} src={p.photo} focus={p.focus} caption={p.caption} />)}</div>
           <List title="Favourite memories" items={f.year2026.memories} /><List title="Funny moments" items={f.year2026.funny} /><List title="Relationship highlights" items={f.year2026.highlights} />
         </>)}
         {step === 1 && (<><List title="Compliments, sincerely" items={f.love.compliments} /><List title="Little things you do" items={f.love.littleThings} /><List title="Qualities I admire" items={f.love.admire} /><List title="Things you don't realise I notice" items={f.love.notice} /></>)}

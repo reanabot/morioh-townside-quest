@@ -13,10 +13,10 @@ export function Portrait({ who, className = "h-24 w-24" }: { who: CastId; classN
   );
 }
 
-export function PhotoSlot({ src, caption, className = "aspect-square w-full" }: { src: string; caption: string; className?: string }) {
+export function PhotoSlot({ src, caption, focus = "50% 50%", className = "aspect-square w-full" }: { src: string; caption: string; focus?: string; className?: string }) {
   return (
     <figure className="panel -rotate-1 p-2">
-      {src ? <img src={src} alt={caption} className={`${className} object-cover`} /> : (
+      {src ? <img src={src} alt={caption} draggable={false} style={{ objectPosition: focus }} className={`${className} object-cover`} /> : (
         <div role="img" aria-label="Photo placeholder" className={`${className} placeholder-frame flex items-center justify-center text-center text-xs font-bold uppercase`}>Add photo</div>
       )}
       <figcaption className="pt-2 text-center font-hand text-xl leading-tight">{caption}</figcaption>
