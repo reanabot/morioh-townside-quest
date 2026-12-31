@@ -52,7 +52,7 @@ export function FinalChapter() {
                     top: t,
                     width: size,
                     height: size,
-                    backgroundColor: c === "bg-pop-pink" ? "hsl(var(--pop-pink))" : c === "bg-pop-yellow" ? "hsl(var(--pop-yellow))" : "hsl(var(--pop-teal))",
+                    backgroundColor: c === "bg-pop-pink" ? "var(--pop-pink)" : c === "bg-pop-yellow" ? "var(--pop-yellow)" : "var(--pop-teal)",
                     animation: `kz-firework 2.8s ${delay}s ease-out infinite`,
                   }}
                 />
