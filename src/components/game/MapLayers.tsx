@@ -15,22 +15,6 @@ export function SceneryLayer() {
 export function AmbientLayer() {
   return (
     <svg viewBox={VB} className={layer} aria-hidden>
-      {/* Super Fly's ridge: hand-inked tree silhouettes, drawn in the same outlined style as the map landmarks. */}
-      {[
-        [770,62,0.78],[835,34,0.92],[965,48,0.88],[990,116,0.82],
-        [982,238,0.95],[940,292,0.86],[812,274,0.92],[756,202,0.86],
-        [785,122,0.72],[850,246,0.76],[968,180,0.82],[798,232,0.74],
-      ].map(([x,y,s],i) => (
-        <g key={i} transform={`translate(${x} ${y}) scale(${s})`}>
-          <ellipse cx="0" cy="28" rx="23" ry="6" fill="#211b2b" opacity="0.16" />
-          <path d="M-2 28 Q-1 10 0 -2 M0 12 L-10 2 M0 8 L9 -4" fill="none" stroke="#755b43" strokeWidth="5" strokeLinecap="round" />
-          <g className="p4-tree-crown" style={{ animationDelay: `${(i % 6) * -0.42}s` }}>
-            <path d="M-28 10 Q-40 2 -31 -11 Q-29 -25 -15 -24 Q-9 -40 5 -32 Q20 -39 25 -22 Q41 -17 34 -2 Q40 12 23 17 Q12 28 -2 20 Q-18 28 -28 10Z" fill={i % 3 === 0 ? "#668c57" : i % 3 === 1 ? "#7c9d63" : "#587e50"} stroke="#211b2b" strokeWidth="2.8" strokeLinejoin="round" />
-            <path d="M-21 -3 Q-14 -18 -2 -18 Q8 -29 18 -15 M-16 8 Q-5 0 4 8 M7 -5 Q17 -13 26 -5" fill="none" stroke="#c2cf91" strokeWidth="2.4" strokeLinecap="round" opacity="0.9" />
-            <path d="M-5 15 Q0 4 4 -7" fill="none" stroke="#365b3c" strokeWidth="2" strokeLinecap="round" opacity="0.7" />
-          </g>
-        </g>
-      ))}
       {WAVES.map(([x, y], i) => <path key={i} className="kz-wave fill-none stroke-paper" style={{ animationDelay: `${i * 0.4}s` }} strokeWidth="2.2" strokeLinecap="round" d={`M${x},${y} q8,-5 16,0 t16,0`} />)}
       {LAMPS.map(([x, y], i) => (
         <g key={i} className="kz-lamp" style={{ animationDelay: `${(i * 1.3) % 5}s`, animationDuration: `${4 + (i % 4)}s` }}>
