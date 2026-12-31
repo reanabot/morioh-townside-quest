@@ -131,10 +131,10 @@ export function SuperFly() {
             </div>
           </div>
           {playing && <div aria-hidden="true" className="pointer-events-none absolute -inset-x-8 -inset-y-7">
-            <svg className="music-note music-note-one" viewBox="0 0 48 64" aria-hidden="true"><path d="M30 5v36c0 7-7 12-14 9-6-2-6-9 0-13 4-2 8-2 11 0V10l17-5v33c0 7-7 12-14 9-6-2-6-9 0-13 4-2 8-2 11 0V5z" fill="#963ee0" stroke="#21152d" strokeWidth="4" strokeLinejoin="round"/></svg>
-            <svg className="music-note music-note-two" viewBox="0 0 48 64" aria-hidden="true"><path d="M30 5v36c0 7-7 12-14 9-6-2-6-9 0-13 4-2 8-2 11 0V10l17-5v33c0 7-7 12-14 9-6-2-6-9 0-13 4-2 8-2 11 0V5z" fill="#963ee0" stroke="#21152d" strokeWidth="4" strokeLinejoin="round"/></svg>
-            <svg className="music-note music-note-three" viewBox="0 0 48 64" aria-hidden="true"><path d="M30 5v36c0 7-7 12-14 9-6-2-6-9 0-13 4-2 8-2 11 0V10l17-5v33c0 7-7 12-14 9-6-2-6-9 0-13 4-2 8-2 11 0V5z" fill="#963ee0" stroke="#21152d" strokeWidth="4" strokeLinejoin="round"/></svg>
-            <svg className="music-note music-note-four" viewBox="0 0 48 64" aria-hidden="true"><path d="M30 5v36c0 7-7 12-14 9-6-2-6-9 0-13 4-2 8-2 11 0V10l17-5v33c0 7-7 12-14 9-6-2-6-9 0-13 4-2 8-2 11 0V5z" fill="#963ee0" stroke="#21152d" strokeWidth="4" strokeLinejoin="round"/></svg>
+            <svg className="music-note music-note-one" viewBox="0 0 48 64" aria-hidden="true"><path d="M29 4 46 1 42 38 37 43 31 40 28 35 29 29 34 25 40 25 39 8 29 11 29 42 24 49 18 52 11 50 7 45 8 39 13 34 20 33 25 36 25 8 29 4Z" fill="#963ee0" stroke="#21152d" strokeWidth="4" strokeLinejoin="round"/></svg>
+            <svg className="music-note music-note-two" viewBox="0 0 48 64" aria-hidden="true"><path d="M29 4 46 1 42 38 37 43 31 40 28 35 29 29 34 25 40 25 39 8 29 11 29 42 24 49 18 52 11 50 7 45 8 39 13 34 20 33 25 36 25 8 29 4Z" fill="#963ee0" stroke="#21152d" strokeWidth="4" strokeLinejoin="round"/></svg>
+            <svg className="music-note music-note-three" viewBox="0 0 48 64" aria-hidden="true"><path d="M29 4 46 1 42 38 37 43 31 40 28 35 29 29 34 25 40 25 39 8 29 11 29 42 24 49 18 52 11 50 7 45 8 39 13 34 20 33 25 36 25 8 29 4Z" fill="#963ee0" stroke="#21152d" strokeWidth="4" strokeLinejoin="round"/></svg>
+            <svg className="music-note music-note-four" viewBox="0 0 48 64" aria-hidden="true"><path d="M29 4 46 1 42 38 37 43 31 40 28 35 29 29 34 25 40 25 39 8 29 11 29 42 24 49 18 52 11 50 7 45 8 39 13 34 20 33 25 36 25 8 29 4Z" fill="#963ee0" stroke="#21152d" strokeWidth="4" strokeLinejoin="round"/></svg>
           </div>}
         </div>
         <h3 className="font-display text-2xl text-ink">Unplanned</h3>
