@@ -59,7 +59,7 @@ function Board({ puzzle, index, onSolved }: { puzzle: Puzzle; index: number; onS
           <div className="pointer-events-none absolute inset-0 z-20">
             <div className="kz-flash absolute -inset-10 bg-paper" />
             <div className="speedlines absolute -inset-10 opacity-80" />
-            {["MEND!", "MEND!", "MEND!!", "GOOD AS NEW!"].map((t, i) => (
+            {["DORARARARA!", "DORARARARA!", "DORARARARA!!", "GOOD AS NEW!"].map((t, i) => (
               <span key={i} className="kz-pop absolute font-display text-4xl text-pop-yellow [text-shadow:3px_3px_0_var(--ink)]" style={{ left: `${[6, 52, 20, 12][i]}%`, top: `${[8, 22, 44, 66][i]}%`, animationDelay: `${i * 0.28}s`, rotate: `${[-12, 9, -5, 4][i]}deg` }}>{t}</span>
             ))}
           </div>
