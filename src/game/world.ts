@@ -12,7 +12,7 @@ export const LOCATIONS: Location[] = [
   { id: "alley", name: "Ghost Girl’s Alley", district: "Kotodai · near Owson", x: 255, y: 735, r: 44, episode: "DIAMOND IS UNBREAKABLE · EPISODE 17", title: "Reimi Sugimoto’s Warning", icon: "👻" },
   { id: "coast", name: "Morioh Port", district: "Morioh Harbour", x: 935, y: 855, r: 50, episode: "DIAMOND IS UNBREAKABLE · MORIOH PORT", title: "A Message from the Harbour", icon: "⚓" },
   { id: "square", name: "Morioh Station", district: "Station Square", x: 500, y: 478, r: 74, episode: "DIAMOND IS UNBREAKABLE · MORIOH STATION", title: "A New Year in Morioh", icon: "🚉" },
-  { id: "tower", name: "Super Fly · Transmission Tower", district: "Morioh Outskirts", x: 830, y: 340, r: 58, episode: "DIAMOND IS UNBREAKABLE · SUPER FLY", title: "The Man Living in a Tower", icon: "🗼" },
+  { id: "tower", name: "Super Fly · Tower", district: "Morioh Outskirts · North Ridge", x: 900, y: 145, r: 58, episode: "DIAMOND IS UNBREAKABLE · SUPER FLY", title: "The Man Living in a Tower", icon: "🗼" },
 ];
 
 export const SPRITE_SPOTS: [number, number][] = [
