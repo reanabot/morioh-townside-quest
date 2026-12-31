@@ -124,10 +124,18 @@ export function SuperFly() {
       </div>
       <div className="panel space-y-3 p-4 text-center">
         <p className="font-display text-xs tracking-[0.2em] text-pop-purple">A RECORD CAUGHT IN THE SIGNAL</p>
-        <div className={`mx-auto flex h-44 w-44 items-center justify-center rounded-full border-[5px] border-ink bg-[repeating-radial-gradient(circle,#17131f_0px,#17131f_3px,#393044_4px,#17131f_6px)] shadow-xl ${playing ? "animate-spin" : ""}`} style={playing ? { animationDuration: "3s" } : undefined}>
-          <div className="flex h-16 w-16 items-center justify-center rounded-full border-2 border-ink bg-pop-yellow text-center text-[9px] font-black leading-tight text-ink">
-            Y + Y<br />OUR SONG
+        <div className="relative mx-auto w-fit">
+          <div className={`flex h-44 w-44 items-center justify-center rounded-full border-[5px] border-ink bg-[repeating-radial-gradient(circle,#17131f_0px,#17131f_3px,#393044_4px,#17131f_6px)] shadow-xl ${playing ? "animate-spin" : ""}`} style={playing ? { animationDuration: "3s" } : undefined}>
+            <div className="flex h-16 w-16 items-center justify-center rounded-full border-2 border-ink bg-pop-yellow text-center text-[9px] font-black leading-tight text-ink">
+              Y + R<br />OUR SONG
+            </div>
           </div>
+          {playing && <div aria-hidden="true" className="pointer-events-none absolute -inset-x-8 -inset-y-7">
+            <span className="music-note music-note-one">♫</span>
+            <span className="music-note music-note-two">♪</span>
+            <span className="music-note music-note-three">♬</span>
+            <span className="music-note music-note-four">♪</span>
+          </div>}
         </div>
         <h3 className="font-display text-2xl text-ink">Unplanned</h3>
         <p className="text-sm font-bold text-ink/70">Clara La San · the song on our frequency</p>
@@ -137,14 +145,13 @@ export function SuperFly() {
           <button className="btn-pop bg-paper text-lg" onClick={() => setPlaying(false)}>■ Stop the record</button>
         )}
         {playing && (
-          <div className="overflow-hidden rounded-lg border-2 border-ink bg-ink">
+          <div className="pointer-events-none absolute h-px w-px overflow-hidden opacity-0" aria-hidden="true">
             <iframe
-              title="Unplanned by Clara La San — official audio"
-              src="https://www.youtube-nocookie.com/embed/dOVPqP9tR4Q?autoplay=1&rel=0"
-              className="aspect-video w-full"
-              allow="autoplay; encrypted-media; picture-in-picture"
-              referrerPolicy="strict-origin-when-cross-origin"
-              allowFullScreen
+              title="Unplanned by Clara La San — audio"
+              src="https://www.youtube-nocookie.com/embed/dOVPqP9tR4Q?autoplay=1&controls=0&modestbranding=1&rel=0"
+              className="h-px w-px"
+              allow="autoplay; encrypted-media"
+              tabIndex={-1}
             />
           </div>
         )}
