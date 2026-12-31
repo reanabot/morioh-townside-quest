@@ -162,7 +162,7 @@ export const content = {
   alley: {
     intro: "Reimi Sugimoto is waiting in Ghost Girl’s Alley. This hidden passage lies between the world of the living and the afterlife. Follow the clues — but when you reach the exit, whatever you do, don’t look back. The spirits will pull you into the afterlife.",
     hiddenMessage: "I love you to the moon and back, more than you know.",
-    secretPhoto: { photo: photo5.url, focus: "50% 100%", caption: "" },
+    secretPhoto: { photo: photo5.url, focus: "50% 100%", caption: "The photo nobody else gets to see." },
     surprise: "You looked back…! Just kidding. Reimi has one last message for you: she knows how much you mean to her. Even the spirits can tell.",
   },
 
