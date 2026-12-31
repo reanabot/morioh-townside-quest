@@ -170,7 +170,7 @@ export const content = {
     encounters: [
       { who: "Joseph Joestar", line: "Listen here, young man! A happy relationship takes patience, good timing, and knowing when to keep your mouth shut. Now, where did those ducks go?" },
       { who: "Shizuka Joestar", line: "Mmm! (She points at Reana, then gives Yoyo a very serious little thumbs-down. Apparently, she thinks your girlfriend is cooler.)" },
-      { who: "Koichi Hirose", line: "I-I have to keep running, but… you two really do make a lovely couple! Echoes!" },
+      { who: "Koichi Hirose", line: "I-I have to keep running, but… you two really do make a lovely couple! Echoes ACT 3!" },
       { who: "Stray Cat", line: "…mrrp. (A bubble floats over, gently boops Yoyo, then drifts toward Reana. It seems to approve of her.)" },
       { who: "Okuyasu Nijimura", line: "Oi, Yoyo! This song's gotta be for you, man. You're so obviously in love it's almost embarrassing! Za Hando!" },
     ],
