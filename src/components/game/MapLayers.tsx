@@ -15,22 +15,22 @@ export function SceneryLayer() {
 export function AmbientLayer() {
   return (
     <svg viewBox={VB} className={layer} aria-hidden>
-      {/* A wooded ridge around Super Fly, with a clearing left for the tower. */}
-      <path d="M748 24 Q830 0 914 22 Q986 30 1000 92 L1000 258 Q962 316 886 315 Q807 305 758 252 Q730 180 748 24Z" fill="#78945f" opacity="0.88" />
-      <path d="M760 44 Q835 12 920 39 T1000 100 M748 210 Q810 278 865 285 T1000 245" fill="none" stroke="#b2bd79" strokeWidth="5" strokeDasharray="3 13" opacity="0.55" />
-      {[[780,55,31],[837,40,35],[964,48,34],[990,112,33],[985,232,38],[942,284,34],[818,270,36],[765,178,34],[790,112,29],[850,228,29],[970,175,31],[800,225,28],[928,75,26]].map(([x,y,r],i) => (
-        <g key={i} transform={`translate(${x} ${y})`}>
-          <ellipse cx="2" cy={r * 0.72} rx={r * 0.72} ry={r * 0.22} fill="#263b2b" opacity="0.25" />
-          <path d={`M-5 ${r * 0.55} L-2 0 L5 ${r * 0.55}Z`} fill="#755b43" stroke="#263b2b" strokeWidth="1.8" />
-          <g className="kz-tree-crown" style={{ animationDelay: `${(i % 5) * -0.35}s` }}>
-            <circle cx="0" cy="0" r={r * 0.72} fill={i % 3 === 0 ? "#527b4d" : i % 3 === 1 ? "#638a55" : "#73965e"} stroke="#263b2b" strokeWidth="2" />
-            <circle cx={-r * 0.34} cy={r * 0.12} r={r * 0.38} fill="#88a66a" opacity="0.88" />
-            <circle cx={r * 0.3} cy={-r * 0.18} r={r * 0.34} fill="#9bb476" opacity="0.8" />
-            <path d={`M-${r * 0.4} -${r * 0.08} q${r * 0.18} -${r * 0.22} ${r * 0.34} -${r * 0.12}`} fill="none" stroke="#c2c98a" strokeWidth="2" strokeLinecap="round" opacity="0.65" />
+      {/* Super Fly's ridge: hand-inked tree silhouettes, drawn in the same outlined style as the map landmarks. */}
+      {[
+        [770,62,0.78],[835,34,0.92],[965,48,0.88],[990,116,0.82],
+        [982,238,0.95],[940,292,0.86],[812,274,0.92],[756,202,0.86],
+        [785,122,0.72],[850,246,0.76],[968,180,0.82],[798,232,0.74],
+      ].map(([x,y,s],i) => (
+        <g key={i} transform={`translate(${x} ${y}) scale(${s})`}>
+          <ellipse cx="0" cy="28" rx="23" ry="6" fill="#211b2b" opacity="0.16" />
+          <path d="M-2 28 Q-1 10 0 -2 M0 12 L-10 2 M0 8 L9 -4" fill="none" stroke="#755b43" strokeWidth="5" strokeLinecap="round" />
+          <g className="p4-tree-crown" style={{ animationDelay: `${(i % 6) * -0.42}s` }}>
+            <path d="M-28 10 Q-40 2 -31 -11 Q-29 -25 -15 -24 Q-9 -40 5 -32 Q20 -39 25 -22 Q41 -17 34 -2 Q40 12 23 17 Q12 28 -2 20 Q-18 28 -28 10Z" fill={i % 3 === 0 ? "#668c57" : i % 3 === 1 ? "#7c9d63" : "#587e50"} stroke="#211b2b" strokeWidth="2.8" strokeLinejoin="round" />
+            <path d="M-21 -3 Q-14 -18 -2 -18 Q8 -29 18 -15 M-16 8 Q-5 0 4 8 M7 -5 Q17 -13 26 -5" fill="none" stroke="#c2cf91" strokeWidth="2.4" strokeLinecap="round" opacity="0.9" />
+            <path d="M-5 15 Q0 4 4 -7" fill="none" stroke="#365b3c" strokeWidth="2" strokeLinecap="round" opacity="0.7" />
           </g>
         </g>
       ))}
-      {[[815,84],[955,220],[778,245],[970,82],[845,286]].map(([x,y],i) => <circle key={i} className="kz-forest-firefly" cx={x} cy={y} r="3.5" style={{ animationDelay: `${i * 0.7}s` }} />)}
       {WAVES.map(([x, y], i) => <path key={i} className="kz-wave fill-none stroke-paper" style={{ animationDelay: `${i * 0.4}s` }} strokeWidth="2.2" strokeLinecap="round" d={`M${x},${y} q8,-5 16,0 t16,0`} />)}
       {LAMPS.map(([x, y], i) => (
         <g key={i} className="kz-lamp" style={{ animationDelay: `${(i * 1.3) % 5}s`, animationDuration: `${4 + (i % 4)}s` }}>
