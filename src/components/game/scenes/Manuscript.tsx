@@ -2,7 +2,42 @@ import { useState } from "react";
 import { content } from "@/game/content";
 import { addOnce, useGame } from "@/game/store";
 import { sfx } from "@/game/sound";
-import { Portrait, Speech } from "../ui";
+import { Speech } from "../ui";
+
+function YohaanPortrait({ className }: { className: string }) {
+  return (
+    <div role="img" aria-label="Manga portrait of Yohaan, with brown skin, straight fluffy dark hair and a cleft chin" className={`${className} shrink-0 overflow-hidden border-[3px] border-ink bg-[#d9c5a4]`}>
+      <svg viewBox="0 0 160 160" className="h-full w-full" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="yohaan-bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stopColor="#f5d6a6" />
+            <stop offset="1" stopColor="#8b7891" />
+          </linearGradient>
+          <linearGradient id="yohaan-skin" x1="0" y1="0" x2="0.9" y2="1">
+            <stop offset="0" stopColor="#a96543" />
+            <stop offset="1" stopColor="#75402f" />
+          </linearGradient>
+        </defs>
+        <rect width="160" height="160" fill="url(#yohaan-bg)" />
+        <path d="M0 24L160 0M0 48L160 24M0 72L160 48M0 96L160 72M0 120L160 96" stroke="#fff" strokeWidth="1" opacity=".22" />
+        <path d="M17 160Q22 119 53 112L108 110Q142 120 148 160Z" fill="#242638" stroke="#171717" strokeWidth="4" />
+        <path d="M61 108L80 132L99 108L92 160H68Z" fill="#eee4d4" stroke="#171717" strokeWidth="2.5" />
+        <path d="M73 119L80 130L87 119L84 160H76Z" fill="#8c6a9f" />
+        <path d="M51 49Q51 27 80 26Q111 27 111 56L106 96Q101 119 81 122Q59 118 53 96Z" fill="url(#yohaan-skin)" stroke="#171717" strokeWidth="3" />
+        <path d="M51 59Q40 39 52 24L45 17L65 20L62 8L78 19L88 5L94 20L111 13L106 29Q123 35 111 62L105 51L98 59L91 48L82 58L73 48L65 58L58 49Z" fill="#171923" stroke="#171717" strokeWidth="4" strokeLinejoin="round" />
+        <path d="M58 68Q66 63 74 68M88 68Q97 63 104 68" fill="none" stroke="#211a19" strokeWidth="3" strokeLinecap="round" />
+        <path d="M64 77Q69 81 75 77M89 77Q96 81 101 77" fill="none" stroke="#171717" strokeWidth="2.5" strokeLinecap="round" />
+        <path d="M82 74L78 91L84 93" fill="none" stroke="#4b2924" strokeWidth="2" strokeLinecap="round" />
+        <path d="M70 101Q81 107 94 100" fill="none" stroke="#281817" strokeWidth="2.5" strokeLinecap="round" />
+        <path d="M80 111L84 113" stroke="#3d211e" strokeWidth="1.8" strokeLinecap="round" />
+        <path d="M51 84Q46 80 49 73M110 84Q116 79 112 72" fill="none" stroke="#171717" strokeWidth="2" />
+        <path d="M25 160L42 126L57 136L64 160M135 160L118 126L103 136L96 160" fill="#34364b" stroke="#171717" strokeWidth="3" />
+        <path d="M18 146L45 134M142 146L115 134" stroke="#d7b35f" strokeWidth="3" />
+        <circle cx="80" cy="143" r="3" fill="#d7b35f" />
+      </svg>
+    </div>
+  );
+}
 
 export function Manuscript() {
   const { save, update } = useGame();
@@ -45,7 +80,7 @@ export function Manuscript() {
 
           {n === 0 && (
             <div className="relative mb-3 grid grid-cols-[auto_1fr] items-center gap-3 overflow-hidden border-[4px] border-ink bg-pop-teal p-2">
-              <Portrait who="player" className="h-28 w-28 border-[3px] border-ink" />
+              <YohaanPortrait className="h-28 w-28" />
               <div className="relative">
                 <span className="font-mono text-[10px] font-black uppercase tracking-widest">Subject under investigation</span>
                 <p className="font-display text-2xl leading-tight">The subject: {content.player}. Drawn from life. He would not stop moving.</p>
