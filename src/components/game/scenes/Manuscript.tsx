@@ -6,34 +6,41 @@ import { Speech } from "../ui";
 
 function YohaanPortrait({ className }: { className: string }) {
   return (
-    <div role="img" aria-label="Manga portrait of Yohaan, with brown skin, straight fluffy dark hair and a cleft chin" className={`${className} shrink-0 overflow-hidden border-[3px] border-ink bg-[#d9c5a4]`}>
-      <svg viewBox="0 0 160 160" className="h-full w-full" xmlns="http://www.w3.org/2000/svg">
+    <div role="img" aria-label="Dramatic Part 4-inspired manga portrait of Yohaan, with brown skin, straight fluffy dark hair and a cleft chin" className={`${className} shrink-0 overflow-hidden border-[3px] border-ink bg-[#e9d6b7]`}>
+      <svg viewBox="0 0 180 180" className="h-full w-full" xmlns="http://www.w3.org/2000/svg">
         <defs>
-          <linearGradient id="yohaan-bg" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stopColor="#f5d6a6" />
-            <stop offset="1" stopColor="#8b7891" />
+          <clipPath id="yohaan-panel-clip"><rect width="180" height="180" /></clipPath>
+          <linearGradient id="yohaan-face" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stopColor="#bd8058" />
+            <stop offset=".55" stopColor="#945638" />
+            <stop offset="1" stopColor="#60372f" />
           </linearGradient>
-          <linearGradient id="yohaan-skin" x1="0" y1="0" x2="0.9" y2="1">
-            <stop offset="0" stopColor="#a96543" />
-            <stop offset="1" stopColor="#75402f" />
-          </linearGradient>
+          <pattern id="yohaan-dots" width="4" height="4" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r=".7" fill="#171717" opacity=".45" />
+          </pattern>
         </defs>
-        <rect width="160" height="160" fill="url(#yohaan-bg)" />
-        <path d="M0 24L160 0M0 48L160 24M0 72L160 48M0 96L160 72M0 120L160 96" stroke="#fff" strokeWidth="1" opacity=".22" />
-        <path d="M17 160Q22 119 53 112L108 110Q142 120 148 160Z" fill="#242638" stroke="#171717" strokeWidth="4" />
-        <path d="M61 108L80 132L99 108L92 160H68Z" fill="#eee4d4" stroke="#171717" strokeWidth="2.5" />
-        <path d="M73 119L80 130L87 119L84 160H76Z" fill="#8c6a9f" />
-        <path d="M51 49Q51 27 80 26Q111 27 111 56L106 96Q101 119 81 122Q59 118 53 96Z" fill="url(#yohaan-skin)" stroke="#171717" strokeWidth="3" />
-        <path d="M51 59Q40 39 52 24L45 17L65 20L62 8L78 19L88 5L94 20L111 13L106 29Q123 35 111 62L105 51L98 59L91 48L82 58L73 48L65 58L58 49Z" fill="#171923" stroke="#171717" strokeWidth="4" strokeLinejoin="round" />
-        <path d="M58 68Q66 63 74 68M88 68Q97 63 104 68" fill="none" stroke="#211a19" strokeWidth="3" strokeLinecap="round" />
-        <path d="M64 77Q69 81 75 77M89 77Q96 81 101 77" fill="none" stroke="#171717" strokeWidth="2.5" strokeLinecap="round" />
-        <path d="M82 74L78 91L84 93" fill="none" stroke="#4b2924" strokeWidth="2" strokeLinecap="round" />
-        <path d="M70 101Q81 107 94 100" fill="none" stroke="#281817" strokeWidth="2.5" strokeLinecap="round" />
-        <path d="M80 111L84 113" stroke="#3d211e" strokeWidth="1.8" strokeLinecap="round" />
-        <path d="M51 84Q46 80 49 73M110 84Q116 79 112 72" fill="none" stroke="#171717" strokeWidth="2" />
-        <path d="M25 160L42 126L57 136L64 160M135 160L118 126L103 136L96 160" fill="#34364b" stroke="#171717" strokeWidth="3" />
-        <path d="M18 146L45 134M142 146L115 134" stroke="#d7b35f" strokeWidth="3" />
-        <circle cx="80" cy="143" r="3" fill="#d7b35f" />
+        <g clipPath="url(#yohaan-panel-clip)">
+          <rect width="180" height="180" fill="#e9d6b7" />
+          <path d="M0 0H180V180H0Z" fill="url(#yohaan-dots)" opacity=".3" />
+          <path d="M-20 34L200 4M-20 58L200 28M-20 82L200 52M-20 106L200 76M-20 130L200 100" stroke="#fff" strokeWidth="2" opacity=".42" />
+          <path d="M4 180Q15 137 53 126L123 122Q164 139 177 180Z" fill="#28283b" stroke="#171717" strokeWidth="5" />
+          <path d="M58 130L89 165L119 128L111 180H68Z" fill="#f3e8d5" stroke="#171717" strokeWidth="3" />
+          <path d="M81 148L89 160L97 148L94 180H84Z" fill="#80618c" />
+          <path d="M52 57Q50 36 72 30Q103 18 124 45L130 81L120 120Q109 143 87 145Q63 139 54 116L48 84Z" fill="url(#yohaan-face)" stroke="#171717" strokeWidth="4.5" />
+          <path d="M49 77Q34 57 48 31L40 19L62 25L57 9L79 22L91 5L100 22L122 13L116 31Q140 40 132 76L124 64L117 77L108 61L99 76L89 60L78 75L68 60L58 77Z" fill="#171923" stroke="#111116" strokeWidth="5" strokeLinejoin="miter" />
+          <path d="M46 52L32 40L49 43M64 32L59 16M91 27L91 10M115 33L130 22" fill="none" stroke="#55556b" strokeWidth="3" />
+          <path d="M55 83Q67 73 80 81L77 87Q66 84 57 91Z" fill="#211b1c" />
+          <path d="M96 81Q110 72 122 82L119 90Q108 84 98 89Z" fill="#211b1c" />
+          <path d="M59 91L78 91M99 91L119 91" stroke="#f2c08e" strokeWidth="2" />
+          <path d="M84 86L79 109L88 112" fill="none" stroke="#542d27" strokeWidth="3" strokeLinecap="round" />
+          <path d="M70 124Q89 132 108 121" fill="none" stroke="#251719" strokeWidth="3.5" strokeLinecap="round" />
+          <path d="M85 135Q90 138 94 134" fill="none" stroke="#3e211e" strokeWidth="2" />
+          <path d="M49 97Q42 91 46 82M128 96Q137 88 132 78" fill="none" stroke="#171717" strokeWidth="3" />
+          <path d="M51 101L61 117L53 121M126 101L116 117L124 121" fill="#6e3d31" opacity=".7" />
+          <path d="M13 153L46 135L62 145L68 180M166 153L132 135L117 145L110 180" fill="none" stroke="#d5b46b" strokeWidth="4" />
+          <path d="M8 10L30 2M12 21L36 12M148 12L173 2M145 24L172 15" stroke="#171717" strokeWidth="2.5" />
+          <text x="12" y="171" fontSize="13" fontWeight="900" fontFamily="serif" fill="#f5d66d" stroke="#171717" strokeWidth="1.4" paintOrder="stroke">ドドド</text>
+        </g>
       </svg>
     </div>
   );
