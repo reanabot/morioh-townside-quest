@@ -131,10 +131,10 @@ export function SuperFly() {
             </div>
           </div>
           {playing && <div aria-hidden="true" className="pointer-events-none absolute -inset-x-8 -inset-y-7">
-            <span className="music-note music-note-one">♫</span>
-            <span className="music-note music-note-two">♪</span>
-            <span className="music-note music-note-three">♬</span>
-            <span className="music-note music-note-four">♪</span>
+            <svg className="music-note music-note-one" viewBox="0 0 48 64" aria-hidden="true"><path d="M29 4v38c0 8-8 13-16 10S7 41 14 37c4-2 8-2 12 0V9z" fill="#8b35d6" stroke="#21152d" strokeWidth="4" strokeLinejoin="round"/><path d="M29 10v34c0 8-8 13-16 10-7-3-6-11 0-15 4-3 9-3 13-1V15l18-5v29c0 8-8 13-16 10-7-3-6-11 0-15 4-3 9-3 13-1V5z" fill="#a85cf0" stroke="#21152d" strokeWidth="3" strokeLinejoin="round"/></svg>
+            <svg className="music-note music-note-two" viewBox="0 0 48 64" aria-hidden="true"><path d="M29 4v38c0 8-8 13-16 10S7 41 14 37c4-2 8-2 12 0V9z" fill="#8b35d6" stroke="#21152d" strokeWidth="4" strokeLinejoin="round"/><path d="M29 10v34c0 8-8 13-16 10-7-3-6-11 0-15 4-3 9-3 13-1V15l18-5v29c0 8-8 13-16 10-7-3-6-11 0-15 4-3 9-3 13-1V5z" fill="#a85cf0" stroke="#21152d" strokeWidth="3" strokeLinejoin="round"/></svg>
+            <svg className="music-note music-note-three" viewBox="0 0 48 64" aria-hidden="true"><path d="M29 4v38c0 8-8 13-16 10S7 41 14 37c4-2 8-2 12 0V9z" fill="#8b35d6" stroke="#21152d" strokeWidth="4" strokeLinejoin="round"/><path d="M29 10v34c0 8-8 13-16 10-7-3-6-11 0-15 4-3 9-3 13-1V15l18-5v29c0 8-8 13-16 10-7-3-6-11 0-15 4-3 9-3 13-1V5z" fill="#a85cf0" stroke="#21152d" strokeWidth="3" strokeLinejoin="round"/></svg>
+            <svg className="music-note music-note-four" viewBox="0 0 48 64" aria-hidden="true"><path d="M29 4v38c0 8-8 13-16 10S7 41 14 37c4-2 8-2 12 0V9z" fill="#8b35d6" stroke="#21152d" strokeWidth="4" strokeLinejoin="round"/><path d="M29 10v34c0 8-8 13-16 10-7-3-6-11 0-15 4-3 9-3 13-1V15l18-5v29c0 8-8 13-16 10-7-3-6-11 0-15 4-3 9-3 13-1V5z" fill="#a85cf0" stroke="#21152d" strokeWidth="3" strokeLinejoin="round"/></svg>
           </div>}
         </div>
         <h3 className="font-display text-2xl text-ink">Unplanned</h3>
