@@ -69,7 +69,12 @@ function GameInner() {
     void map.current?.flyTo(x, y, 1.6, 450);
     update((s) => ({ ...s, sprites: addOnce(s.sprites, i) })); setSurprise(i);
   };
-  const closeSurprise = () => { setSurprise(null); if (save.sprites.length >= TOTALS.sprites && !save.cutsceneSeen) { setCut(0); sfx.impact(); } };
+  const closeSurprise = () => {
+    setSurprise(null);
+    // Return to the town overview automatically after the Korobi reveal.
+    void map.current?.home();
+    if (save.sprites.length >= TOTALS.sprites && !save.cutsceneSeen) { setCut(0); sfx.impact(); }
+  };
 
   const sp = surprise === null ? undefined : content.sprites[surprise];
   const panel = cut === null ? undefined : content.cutscene[cut];
