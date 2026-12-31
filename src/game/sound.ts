@@ -29,6 +29,13 @@ function noise(dur: number, vol = 0.08, from = 400, to = 4000) {
   g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
   src.connect(f).connect(g).connect(c.destination); src.start(t);
 }
+function hairWhip() {
+  // Original synthetic manga-style hair lash: a fast airy sweep followed by a sharp crack.
+  noise(0.34, 0.12, 5200, 260);
+  noise(0.09, 0.1, 1800, 6200);
+  tone(145, 0.16, "sawtooth", 0.075, 0.12, 48);
+  tone(920, 0.045, "square", 0.035, 0.13, 260);
+}
 export const sfx = {
   click: () => tone(520, 0.07, "square", 0.04),
   whoosh: () => noise(0.45, 0.07, 300, 5000),
@@ -36,6 +43,7 @@ export const sfx = {
   collect: () => [660, 880, 1320].forEach((f, i) => tone(f, 0.12, "triangle", 0.07, i * 0.07)),
   right: () => [523, 659, 784].forEach((f, i) => tone(f, 0.14, "triangle", 0.07, i * 0.09)),
   wrong: () => { tone(200, 0.35, "sawtooth", 0.09, 0, 70); noise(0.5, 0.09, 5000, 500); },
+  yukakoWhip: hairWhip,
   lock: () => { tone(160, 0.1, "square", 0.06); tone(120, 0.16, "square", 0.06, 0.11); },
   snap: () => tone(880, 0.06, "triangle", 0.06),
   fanfare: () => [523, 659, 784, 1047, 784, 1047].forEach((f, i) => tone(f, 0.2, "triangle", 0.07, i * 0.13)),
