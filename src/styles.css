@@ -311,17 +311,16 @@ body {
 }
 
 
-/* Super Fly's wooded ridge: gentle canopy sway, matching the town-map motion. */
-.kz-tree-crown {
-  transform-box: fill-box;
-  transform-origin: 50% 85%;
-  animation: kz-wiggle 4.2s ease-in-out infinite;
+/* Super Fly's hand-inked canopy uses the same restrained sway as the map's other illustrated details. */
+@keyframes p4-tree-sway {
+  0%, 100% { transform: rotate(-1.5deg); }
+  50% { transform: rotate(1.5deg); }
 }
-.kz-forest-firefly {
-  fill: var(--pop-yellow);
-  filter: drop-shadow(0 0 5px var(--pop-yellow));
-  animation: kz-blink 3.8s ease-in-out infinite;
+.p4-tree-crown {
+  transform-box: fill-box;
+  transform-origin: 50% 90%;
+  animation: p4-tree-sway 4.8s ease-in-out infinite;
 }
 @media (prefers-reduced-motion: reduce) {
-  .kz-tree-crown, .kz-forest-firefly { animation: none; }
+  .p4-tree-crown { animation: none; }
 }
