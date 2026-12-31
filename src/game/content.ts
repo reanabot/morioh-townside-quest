@@ -174,7 +174,7 @@ export const content = {
       { who: "Stray Cat", line: "…mrrp. (A bubble floats over, gently boops Yoyo, then drifts toward Reana. It seems to approve of her.)" },
       { who: "Okuyasu Nijimura", line: "Oi, Yoyo! This song's gotta be for you, man. You're so obviously in love it's almost embarrassing! Za Hando!" },
     ],
-    secret: "Carved into the bench under the cherry tree: 'Y + R, 2026.' Somebody was here before you.",
+    secret: "A page from Rohan Kishibe’s manga has blown beneath Angelo Rock. In the margin, written in tiny ink: ‘Y + R, 2026.’ Heaven’s Door must have left you a little message.",
   },
 
   coast: {
