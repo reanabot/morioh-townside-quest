@@ -311,16 +311,3 @@ body {
 }
 
 
-/* Super Fly's hand-inked canopy uses the same restrained sway as the map's other illustrated details. */
-@keyframes p4-tree-sway {
-  0%, 100% { transform: rotate(-1.5deg); }
-  50% { transform: rotate(1.5deg); }
-}
-.p4-tree-crown {
-  transform-box: fill-box;
-  transform-origin: 50% 90%;
-  animation: p4-tree-sway 4.8s ease-in-out infinite;
-}
-@media (prefers-reduced-motion: reduce) {
-  .p4-tree-crown { animation: none; }
-}
