@@ -309,3 +309,19 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .music-note { animation: none; opacity: 1; }
 }
+
+
+/* Super Fly's wooded ridge: gentle canopy sway, matching the town-map motion. */
+.kz-tree-crown {
+  transform-box: fill-box;
+  transform-origin: 50% 85%;
+  animation: kz-wiggle 4.2s ease-in-out infinite;
+}
+.kz-forest-firefly {
+  fill: var(--pop-yellow);
+  filter: drop-shadow(0 0 5px var(--pop-yellow));
+  animation: kz-blink 3.8s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .kz-tree-crown, .kz-forest-firefly { animation: none; }
+}
