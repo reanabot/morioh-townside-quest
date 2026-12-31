@@ -33,9 +33,29 @@ export function FinalChapter() {
         {step === 2 && (<><List title="Future dates" items={f.year2027.dates} /><List title="Places to visit" items={f.year2027.places} /><List title="Things to do together" items={f.year2027.activities} /><List title="Things to look forward to" items={f.year2027.lookingForward} /></>)}
         {step === 3 && (
           <div className="relative">
-            <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden>
-              {[["12%", "4%", "bg-pop-pink"], ["78%", "10%", "bg-pop-yellow"], ["50%", "0%", "bg-pop-teal"]].map(([l, t, c], i) => (
-                <span key={i} className={`absolute h-40 w-40 rounded-full ${c} opacity-0 [mask-image:repeating-conic-gradient(black_0_4deg,transparent_4deg_14deg)]`} style={{ left: l, top: t, animation: `kz-firework 2.6s ${i * 0.8}s ease-out infinite` }} />
+            <div className="pointer-events-none absolute -inset-8 z-10 overflow-visible" aria-hidden>
+              {[
+                ["-3%", "2%", "bg-pop-pink", "8rem", 0],
+                ["88%", "0%", "bg-pop-yellow", "9rem", 0.35],
+                ["-5%", "48%", "bg-pop-teal", "7rem", 0.7],
+                ["92%", "55%", "bg-pop-pink", "8rem", 1.05],
+                ["18%", "92%", "bg-pop-yellow", "6rem", 1.4],
+                ["76%", "94%", "bg-pop-teal", "7rem", 1.75],
+                ["48%", "-8%", "bg-pop-pink", "6rem", 2.1],
+                ["52%", "62%", "bg-pop-yellow", "5rem", 2.45],
+              ].map(([l, t, c, size, delay], i) => (
+                <span
+                  key={i}
+                  className={`absolute rounded-full opacity-0 [mask-image:repeating-conic-gradient(black_0_3deg,transparent_3deg_12deg)]`}
+                  style={{
+                    left: l,
+                    top: t,
+                    width: size,
+                    height: size,
+                    backgroundColor: c === "bg-pop-pink" ? "hsl(var(--pop-pink))" : c === "bg-pop-yellow" ? "hsl(var(--pop-yellow))" : "hsl(var(--pop-teal))",
+                    animation: `kz-firework 2.8s ${delay}s ease-out infinite`,
+                  }}
+                />
               ))}
             </div>
             <article className="relative mx-auto max-w-xl rounded-sm bg-paper p-6 font-hand text-2xl leading-relaxed text-ink shadow-2xl" data-testid="final-letter">
