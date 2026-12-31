@@ -124,8 +124,8 @@ export function SuperFly() {
       </div>
       <div className="panel space-y-3 p-4 text-center">
         <p className="font-display text-xs tracking-[0.2em] text-pop-purple">A RECORD CAUGHT IN THE SIGNAL</p>
-        <div className="mx-auto flex h-44 w-44 items-center justify-center rounded-full border-[5px] border-ink bg-[repeating-radial-gradient(circle,#17131f_0px,#17131f_3px,#393044_4px,#17131f_6px)] shadow-xl">
-          <div className={`flex h-16 w-16 items-center justify-center rounded-full border-2 border-ink bg-pop-yellow text-center text-[9px] font-black leading-tight text-ink ${playing ? "animate-spin" : ""}`} style={playing ? { animationDuration: "3s" } : undefined}>
+        <div className={`mx-auto flex h-44 w-44 items-center justify-center rounded-full border-[5px] border-ink bg-[repeating-radial-gradient(circle,#17131f_0px,#17131f_3px,#393044_4px,#17131f_6px)] shadow-xl ${playing ? "animate-spin" : ""}`} style={playing ? { animationDuration: "3s" } : undefined}>
+          <div className="flex h-16 w-16 items-center justify-center rounded-full border-2 border-ink bg-pop-yellow text-center text-[9px] font-black leading-tight text-ink">
             Y + Y<br />OUR SONG
           </div>
         </div>
