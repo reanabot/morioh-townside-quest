@@ -55,7 +55,7 @@ export const content = {
       { id: "ticket", object: "Photograph", emoji: "📸", title: "My Fav Pic of You", photo: photo2.url, focus: "50% 40%", message: "The photo that makes her stop scrolling every single time. This one belongs here." },
       { id: "mug", object: "Date-night keepsake", emoji: "💌", title: "DTF Night", photo: photo3.url, focus: "50% 60%", message: "A night out, a favourite memory, and one more little piece of your story restored." },
     ],
-    finalMemory: { title: "The Memory That Stayed", photo: photo4.url, focus: "50% 60%", message: "Some memories are stronger than any Stand. Add your favourite photo and the story behind it here." },
+    finalMemory: { title: "The Memory That Stayed", photo: photo4.url, focus: "50% 60%", message: "" },
   },
 
   exam: {
