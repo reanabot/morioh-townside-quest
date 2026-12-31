@@ -29,7 +29,7 @@ export function FinalChapter() {
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">{f.year2026.photos.map((p, i) => <PhotoSlot key={i} src={p.photo} focus={p.focus} caption={p.caption} />)}</div>
           <List title="Favourite memories" items={f.year2026.memories} /><List title="Funny moments" items={f.year2026.funny} /><List title="Relationship highlights" items={f.year2026.highlights} />
         </>)}
-        {step === 1 && (<><List title="Compliments, sincerely" items={f.love.compliments} /><List title="Little things you do" items={f.love.littleThings} /><List title="Qualities I admire" items={f.love.admire} /><List title="Things you don't realise I notice" items={f.love.notice} /></>)}
+        {step === 1 && (<><List title="The first things I noticed" items={f.love.compliments} /><List title="The little things" items={f.love.littleThings} /><List title="Getting to know you" items={f.love.admire} /><List title="Who you are to me now" items={f.love.notice} /></>)}
         {step === 2 && (<><List title="Future dates" items={f.year2027.dates} /><List title="Places to visit" items={f.year2027.places} /><List title="Things to do together" items={f.year2027.activities} /><List title="Things to look forward to" items={f.year2027.lookingForward} /></>)}
         {step === 3 && (
           <div className="relative">
